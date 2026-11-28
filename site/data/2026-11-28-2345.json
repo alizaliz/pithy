@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-28-2345",
+  "date": "2026-11-28",
+  "slot": "2345",
+  "text": "Whoever undertakes to set himself up as a judge of Truth and Knowledge is shipwrecked by the laughter of the gods.",
+  "author": "Albert Einstein",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Albert_Einstein",
+  "sentiment": "Piques interest",
+  "visual_brief": "An abstract precision instrument evoking: piques interest, as an engineering drawing",
+  "alt": "Technical line drawing of a precision instrument",
+  "image": "data/images/2026-11-28-2345.svg",
+  "image_method": "llm",
+  "errors": {
+    "curator": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ],
+    "image": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
+}

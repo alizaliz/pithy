@@ -1,24 +1,22 @@
 {
-  "id": "2026-11-28-1145",
+  "id": "2026-11-28-2345",
   "date": "2026-11-28",
-  "slot": "1145",
-  "text": "As human beings, we are part of the whole stream of life.",
-  "author": "Rachel Carson",
+  "slot": "2345",
+  "text": "Whoever undertakes to set himself up as a judge of Truth and Knowledge is shipwrecked by the laughter of the gods.",
+  "author": "Albert Einstein",
   "work": null,
-  "origin": "https://en.wikiquote.org/wiki/Rachel_Carson",
-  "sentiment": "Wonder",
-  "visual_brief": "An abstract precision instrument evoking: wonder, as an engineering drawing",
+  "origin": "https://en.wikiquote.org/wiki/Albert_Einstein",
+  "sentiment": "Piques interest",
+  "visual_brief": "An abstract precision instrument evoking: piques interest, as an engineering drawing",
   "alt": "Technical line drawing of a precision instrument",
-  "image": "data/images/2026-11-28-1145.svg",
-  "image_method": "fallback",
+  "image": "data/images/2026-11-28-2345.svg",
+  "image_method": "llm",
   "errors": {
     "curator": [
-      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
     ],
     "image": [
-      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "LLM request failed: TimeoutError after 240s: The read operation timed out"
     ]
   }
