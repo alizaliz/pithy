@@ -1,0 +1,20 @@
+{
+  "id": "2026-11-29-1145",
+  "date": "2026-11-29",
+  "slot": "1145",
+  "text": "The view that people in the future matter just as much as us has deep practical implications. We have a long way to go if we are to understand these and integrate them fully into our moral thinking.",
+  "author": "Toby Ord",
+  "work": "The Precipice",
+  "origin": "baked",
+  "sentiment": "Philosophical",
+  "visual_brief": "An abstract precision instrument evoking: philosophical, as an engineering drawing",
+  "alt": "Technical line drawing of a precision instrument",
+  "image": "data/images/2026-11-29-1145.svg",
+  "image_method": "llm",
+  "errors": {
+    "curator": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
+}
