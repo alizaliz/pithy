@@ -1,0 +1,14 @@
+{
+  "id": "2026-11-29-2345",
+  "date": "2026-11-29",
+  "slot": "2345",
+  "text": "What does not kill me, makes me stronger.",
+  "author": "Friedrich Nietzsche",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Friedrich_Nietzsche",
+  "sentiment": "Motivational",
+  "visual_brief": "An engineering cross-section of a heavy hydraulic drop hammer striking a steel billet clamped on an anvil. Crisp technical linework with dimension ticks, downward force vectors through the ram, and parabolic stress-distribution lines radiating through the forged workpiece.",
+  "alt": "Cross-section engineering drawing of a drop hammer striking steel on an anvil",
+  "image": "data/images/2026-11-29-2345.svg",
+  "image_method": "llm"
+}
