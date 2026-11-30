@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-30-1145",
+  "date": "2026-11-30",
+  "slot": "1145",
+  "text": "Now I am become Death, the destroyer of worlds.",
+  "author": "J. Robert Oppenheimer",
+  "work": "quoting the Bhagavad Gita",
+  "origin": "baked",
+  "sentiment": "Melancholic",
+  "visual_brief": "An abstract precision instrument evoking: melancholic, as an engineering drawing",
+  "alt": "Technical line drawing of a precision instrument",
+  "image": "data/images/2026-11-30-1145.svg",
+  "image_method": "fallback",
+  "errors": {
+    "curator": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ],
+    "image": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
+}
