@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-01-1145",
+  "date": "2026-12-01",
+  "slot": "1145",
+  "text": "The smug mask of virtue triumphant could be almost as horrible as the face of wickedness revealed.",
+  "author": "Terry Pratchett",
+  "work": "Discworld",
+  "origin": "https://en.wikiquote.org/wiki/Discworld",
+  "sentiment": "Political",
+  "visual_brief": "An architectural elevation and section drawing of an imposing, pristine classical triumphal arch. Above the ground line, the stone facade is perfectly symmetrical and flawless, while the subterranean cutaway reveals heavy, jagged iron counterweights and reinforced retaining clamps anchored deep in bedrock.",
+  "alt": "Architectural cross-section of a triumphal arch anchored by subterranean iron weights.",
+  "image": "data/images/2026-12-01-1145.svg",
+  "image_method": "llm"
+}
