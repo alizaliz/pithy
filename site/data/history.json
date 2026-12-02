@@ -852,5 +852,12 @@
   "hash": "617e364dc916",
   "sentiment": "Political",
   "source": "Terry Pratchett"
+ },
+ {
+  "id": "2026-12-01-2345",
+  "date": "2026-12-01",
+  "hash": "6ee530ef958c",
+  "sentiment": "Tender",
+  "source": "baked"
  }
 ]
