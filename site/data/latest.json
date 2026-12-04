@@ -1,25 +1,14 @@
 {
-  "id": "2026-12-03-1145",
-  "date": "2026-12-03",
+  "id": "2026-12-04-1145",
+  "date": "2026-12-04",
   "slot": "1145",
-  "text": "We cannot reason ourselves out of our basic irrationality. All we can do is to learn the art of being irrational in a reasonable way.",
-  "author": "Aldous Huxley",
-  "work": null,
-  "origin": "https://en.wikiquote.org/wiki/Aldous_Huxley",
-  "sentiment": "Philosophical",
-  "visual_brief": "An abstract precision instrument evoking: philosophical, as an engineering drawing",
-  "alt": "Technical line drawing of a precision instrument",
-  "image": "data/images/2026-12-03-1145.svg",
-  "image_method": "fallback",
-  "errors": {
-    "curator": [
-      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "LLM request failed: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate- [quota: GenerateRequestsPerDayPerProjectPerModel-FreeTier; limit 20]"
-    ],
-    "image": [
-      "LLM request skipped: daily quota exhausted (You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate- [quota: GenerateRequestsPerDayPerProjectPerModel-FreeTier; limit 20])",
-      "LLM request skipped: daily quota exhausted (You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate- [quota: GenerateRequestsPerDayPerProjectPerModel-FreeTier; limit 20])",
-      "LLM request skipped: daily quota exhausted (You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate- [quota: GenerateRequestsPerDayPerProjectPerModel-FreeTier; limit 20])"
-    ]
-  }
+  "text": "Put an end once for all to this discussion of what a good man should be, and be one.",
+  "author": "Marcus Aurelius",
+  "work": "Meditations",
+  "origin": "https://en.wikiquote.org/wiki/Marcus_Aurelius",
+  "sentiment": "Motivational",
+  "visual_brief": "Precise architectural section of a heavy, solid plumb bob suspended by a single taut wire, coming to rest precisely over an engraved datum cross on a foundation block. Fine orthogonal grid lines, coordinate tick marks, and plumb-line alignment markers emphasize true verticality.",
+  "alt": "White line drawing of a weighted plumb bob suspended over datum marks.",
+  "image": "data/images/2026-12-04-1145.svg",
+  "image_method": "llm"
 }
