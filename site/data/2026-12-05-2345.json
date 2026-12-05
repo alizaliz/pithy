@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-05-2345",
+  "date": "2026-12-05",
+  "slot": "2345",
+  "text": "Every war, when it comes, or before it comes, is represented not as a war but as an act of self-defence against a homicidal maniac.",
+  "author": "George Orwell",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/George_Orwell",
+  "sentiment": "Wry",
+  "visual_brief": "A precise engineering drawing showing orthographic views and a cross-section of an immense, spike-fronted ramming shield driven by heavy hydraulic pistons. Motion arrows and force vectors indicate catastrophic forward momentum, while miniature stabilizing outriggers ironically anchor it to the rear.",
+  "alt": "Engineering diagram of a massive armored ram disguised as a defensive shield.",
+  "image": "data/images/2026-12-05-2345.svg",
+  "image_method": "llm"
+}
