@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-05-1145",
+  "date": "2026-12-05",
+  "slot": "1145",
+  "text": "We few, we happy few, we band of brothers — joined in the serious business of keeping our food, shelter, clothing and loved ones from combining with oxygen.",
+  "author": "Kurt Vonnegut",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Kurt_Vonnegut",
+  "sentiment": "Melancholic",
+  "visual_brief": "Technical cross-section drawing of a heavy glass bell jar mounted on a machined brass base, sealing a fragile dry leaf within a vacuum. Fine dimension lines, pressure gauge details, and delicate flow arrows show the evacuation of ambient air.",
+  "alt": "Technical cross-section of a vacuum chamber preserving a single fallen leaf",
+  "image": "data/images/2026-12-05-1145.svg",
+  "image_method": "llm"
+}
