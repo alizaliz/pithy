@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-06-1145",
+  "id": "2026-12-06-2345",
   "date": "2026-12-06",
-  "slot": "1145",
-  "text": "Armies are necessary, before all things, for the defense of governments from their own oppressed and enslaved subjects.",
-  "author": "Leo Tolstoy",
+  "slot": "2345",
+  "text": "It may be beyond your comprehension, but I can hold power without using it.",
+  "author": "Brent Weeks",
   "work": null,
-  "origin": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
-  "sentiment": "Political",
-  "visual_brief": "An architectural plan view and section of a massive circular fortress wall, rendered as a precise white-on-black blueprint with dimension lines and centerlines. Crucially, all defensive battlements, embrasures, and angled firing slits point inward toward the enclosed courtyard rather than outward toward the perimeter.",
-  "alt": "Architectural blueprint of a circular fortress with defenses facing inward.",
-  "image": "data/images/2026-12-06-1145.svg",
+  "origin": "https://en.wikiquote.org/wiki/Brent_Weeks",
+  "sentiment": "Martial Arts",
+  "visual_brief": "A precise engineering blueprint showing a cross-section of a massive industrial torsion spring held under extreme tension by a single mechanical locking pawl. Vector arrows and dimension lines indicate stored potential energy held in complete, motionless equilibrium.",
+  "alt": "Engineering blueprint of a heavy torsion spring locked in static equilibrium",
+  "image": "data/images/2026-12-06-2345.svg",
   "image_method": "llm"
 }
