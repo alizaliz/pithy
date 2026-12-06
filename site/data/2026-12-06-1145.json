@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-06-1145",
+  "date": "2026-12-06",
+  "slot": "1145",
+  "text": "Armies are necessary, before all things, for the defense of governments from their own oppressed and enslaved subjects.",
+  "author": "Leo Tolstoy",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
+  "sentiment": "Political",
+  "visual_brief": "An architectural plan view and section of a massive circular fortress wall, rendered as a precise white-on-black blueprint with dimension lines and centerlines. Crucially, all defensive battlements, embrasures, and angled firing slits point inward toward the enclosed courtyard rather than outward toward the perimeter.",
+  "alt": "Architectural blueprint of a circular fortress with defenses facing inward.",
+  "image": "data/images/2026-12-06-1145.svg",
+  "image_method": "llm"
+}
