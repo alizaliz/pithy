@@ -1,14 +1,19 @@
 {
-  "id": "2026-12-06-2345",
-  "date": "2026-12-06",
-  "slot": "2345",
-  "text": "It may be beyond your comprehension, but I can hold power without using it.",
-  "author": "Brent Weeks",
-  "work": null,
-  "origin": "https://en.wikiquote.org/wiki/Brent_Weeks",
-  "sentiment": "Martial Arts",
-  "visual_brief": "A precise engineering blueprint showing a cross-section of a massive industrial torsion spring held under extreme tension by a single mechanical locking pawl. Vector arrows and dimension lines indicate stored potential energy held in complete, motionless equilibrium.",
-  "alt": "Engineering blueprint of a heavy torsion spring locked in static equilibrium",
-  "image": "data/images/2026-12-06-2345.svg",
-  "image_method": "llm"
+  "id": "2026-12-07-1145",
+  "date": "2026-12-07",
+  "slot": "1145",
+  "text": "If a man has lost a leg or an eye, he knows he has lost a leg or an eye; but if he has lost a self—himself—he cannot know it, because he is no longer there to know it.",
+  "author": "Oliver Sacks",
+  "work": "The Man Who Mistook His Wife for a Hat",
+  "origin": "baked",
+  "sentiment": "Philosophical",
+  "visual_brief": "A precise cross-sectional engineering drawing of a hollow periscope or viewing chamber, showing internal reflecting mirrors that bounce light rays toward a missing focal plane, where the ray lines diverge into an empty void. Fine dimension lines, hatch marks, and dashed optical paths are rendered in white on black.",
+  "alt": "Cross-section line drawing of an optical instrument with a missing focal point",
+  "image": "data/images/2026-12-07-1145.svg",
+  "image_method": "llm",
+  "errors": {
+    "image": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
 }
