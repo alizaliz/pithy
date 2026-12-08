@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-08-2345",
+  "date": "2026-12-08",
+  "slot": "2345",
+  "text": "Seek freedom and become captive of your desires. Seek discipline and find your liberty.",
+  "author": "Frank Herbert",
+  "work": "Dune",
+  "origin": "https://en.wikiquote.org/wiki/Dune",
+  "sentiment": "Motivational",
+  "visual_brief": "A precise engineering drawing of an anchor escapement mechanism and toothed escape wheel, shown in crisp white line orthographic view with dimension marks and rotational arrows indicating the arrest and release of kinetic energy.",
+  "alt": "Engineering schematic of an anchor escapement mechanism regulating a gear",
+  "image": "data/images/2026-12-08-2345.svg",
+  "image_method": "llm"
+}
