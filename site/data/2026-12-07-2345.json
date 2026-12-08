@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-07-2345",
+  "date": "2026-12-07",
+  "slot": "2345",
+  "text": "Half of what I say is meaningless, but I say it so that the other half may reach you.",
+  "author": "Kahlil Gibran",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Kahlil_Gibran",
+  "sentiment": "Tender",
+  "visual_brief": "A precision technical line drawing of two parabolic acoustic mirrors facing each other across a wide void. Wide, faint dashed wavefronts disperse outward from one dish, with only a narrow, bright focal beam converging precisely into the center receiver of the other.",
+  "alt": "Technical drawing of two parabolic acoustic dishes transmitting across empty space",
+  "image": "data/images/2026-12-07-2345.svg",
+  "image_method": "llm"
+}
