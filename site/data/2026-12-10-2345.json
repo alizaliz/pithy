@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-10-2345",
+  "date": "2026-12-10",
+  "slot": "2345",
+  "text": "We do not construct the world from our experiences; we are aware of the world in our experiences.",
+  "author": "Jacob Bronowski",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Jacob_Bronowski",
+  "sentiment": "Philosophical",
+  "visual_brief": "A precise engineering cross-section of an expansion cloud chamber, featuring a thick brass base, cooling jacket, and clear observation dome. Inside the chamber, delicate ionization trails condense and curve along invisible magnetic field lines, accompanied by subtle vector arrows and fine dimensional grid marks.",
+  "alt": "Cross-section engineering drawing of a cloud chamber with curved particle tracks.",
+  "image": "data/images/2026-12-10-2345.svg",
+  "image_method": "llm"
+}
