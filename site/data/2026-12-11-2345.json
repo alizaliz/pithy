@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-11-2345",
+  "date": "2026-12-11",
+  "slot": "2345",
+  "text": "History needs shepherds, not butchers.",
+  "author": "Terry Pratchett",
+  "work": "Discworld",
+  "origin": "https://en.wikiquote.org/wiki/Discworld",
+  "sentiment": "Political",
+  "visual_brief": "An orthographic engineering drawing of a river diversion weir and sweeping sluice gate, redirecting a turbulent torrent into stepped, calm irrigation channels. Fine white linework on solid black details the curvature radii, water-flow vectors, and gradient dimensions.",
+  "alt": "Engineering schematic of a curving river weir directing turbulent water into channels",
+  "image": "data/images/2026-12-11-2345.svg",
+  "image_method": "llm"
+}
