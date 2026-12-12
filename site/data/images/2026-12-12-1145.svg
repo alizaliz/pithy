@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  
+  <rect width="800" height="800" fill="#000000" />
+
+  
+  
+  <line x1="-50" y1="460" x2="850" y2="400" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.18" />
+  <line x1="-20" y1="580" x2="820" y2="340" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.15" />
+  <line x1="60" y1="780" x2="720" y2="280" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.18" />
+  
+  
+  
+  <line x1="0" y1="440" x2="800" y2="390" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.3" />
+  <line x1="0" y1="425" x2="800" y2="375" stroke="#ffffff" stroke-width="1.0" stroke-opacity="0.4" />
+  
+  
+  <line x1="110" y1="50" x2="110" y2="435" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.25" />
+  <line x1="125" y1="50" x2="125" y2="433" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.35" />
+  
+  <line x1="160" y1="180" x2="220" y2="120" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.2" />
+  <line x1="175" y1="230" x2="260" y2="145" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.25" />
+  <line x1="640" y1="210" x2="720" y2="130" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.2" />
+
+  
+  <line x1="-30" y1="565" x2="830" y2="480" stroke="#ffffff" stroke-width="1.8" />
+  <line x1="-10" y1="568" x2="810" y2="483" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.5" />
+  
+  
+  <line x1="-30" y1="605" x2="830" y2="520" stroke="#ffffff" stroke-width="2.0" />
+  <line x1="-30" y1="615" x2="830" y2="530" stroke="#ffffff" stroke-width="1.0" stroke-opacity="0.6" />
+
+  
+  <path d="M 40,555 C 120,545 220,535 310,528" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.35" />
+  <path d="M 280,530 C 360,522 480,512 580,504" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.35" />
+  <path d="M 150,580 L 190,576 M 200,575 L 280,568" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" />
+  <path d="M 420,550 C 470,546 540,538 610,532" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.25" />
+  
+  <path d="M 180,588 L 195,612" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.4" />
+  <path d="M 520,552 L 535,578" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.35" />
+  <path d="M 680,535 L 690,558" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.35" />
+  
+  <line x1="320" y1="610" x2="320" y2="670" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" stroke-dasharray="2,4" />
+  <line x1="580" y1="580" x2="580" y2="650" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" stroke-dasharray="2,4" />
+
+  
+  
+  <line x1="260" y1="320" x2="260" y2="600" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" stroke-dasharray="8,4,2,4" />
+  <line x1="160" y1="410" x2="360" y2="410" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+  <line x1="160" y1="540" x2="360" y2="540" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+  <line x1="150" y1="390" x2="150" y2="560" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+  <line x1="370" y1="390" x2="370" y2="560" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+  
+  
+  <ellipse cx="260" cy="545" rx="72" ry="16" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.3" stroke-dasharray="3,3" />
+  <line x1="205" y1="545" x2="235" y2="552" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <line x1="220" y1="546" x2="255" y2="554" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <line x1="245" y1="548" x2="285" y2="555" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <line x1="270" y1="548" x2="310" y2="554" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+
+  
+  <path d="M 205,538 C 205,550 315,550 315,538" stroke="#ffffff" stroke-width="1.8" />
+  <path d="M 205,538 C 205,530 315,530 315,538" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" stroke-dasharray="3,3" />
+  
+  
+  <ellipse cx="260" cy="412" rx="68" ry="17" stroke="#ffffff" stroke-width="1.8" />
+  
+  <ellipse cx="260" cy="413" rx="61" ry="14" stroke="#ffffff" stroke-width="1.0" stroke-opacity="0.7" />
+  <ellipse cx="260" cy="426" rx="55" ry="12" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.8" />
+  
+  <path d="M 235,426 C 250,422 270,429 285,425" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.6" />
+
+  
+  <path d="M 192,412 C 170,450 172,505 205,538" stroke="#ffffff" stroke-width="2.2" />
+  <path d="M 328,412 C 350,450 348,505 315,538" stroke="#ffffff" stroke-width="2.0" />
+  
+  <path d="M 193,410 C 173,448 174,507 206,540" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.4" />
+  <path d="M 327,411 C 347,448 346,504 313,537" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.4" />
+
+  
+  <path d="M 180,452 C 215,466 305,466 340,452" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.4" />
+  <path d="M 175,482 C 215,498 305,498 345,482" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.5" />
+  <path d="M 183,512 C 215,528 305,528 337,512" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.4" />
+
+  
+  <path d="M 188,485 C 196,498 206,508 218,518" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <path d="M 196,493 C 204,505 215,515 228,524" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <path d="M 205,503 C 213,513 225,522 238,530" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+
+  
+  <path d="M 192,425 C 130,420 120,490 180,510" stroke="#ffffff" stroke-width="2.2" />
+  <path d="M 194,435 C 145,435 138,480 182,499" stroke="#ffffff" stroke-width="1.3" stroke-opacity="0.8" />
+  
+  <path d="M 191,422 C 125,417 115,492 178,513" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" />
+  <line x1="135" y1="455" x2="148" y2="457" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" />
+  <line x1="138" y1="470" x2="152" y2="471" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" />
+
+
+  
+  
+  <line x1="510" y1="260" x2="510" y2="570" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" stroke-dasharray="8,4,2,4" />
+  <line x1="435" y1="350" x2="585" y2="350" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+  <line x1="435" y1="500" x2="585" y2="500" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+  <line x1="440" y1="330" x2="440" y2="520" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+  <line x1="580" y1="330" x2="580" y2="520" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+
+  
+  <ellipse cx="515" cy="505" rx="55" ry="14" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.25" stroke-dasharray="3,3" />
+  <line x1="475" y1="505" x2="510" y2="512" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <line x1="495" y1="507" x2="535" y2="514" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <line x1="520" y1="508" x2="555" y2="513" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+
+  
+  <path d="M 465,498 C 465,508 555,508 555,498" stroke="#ffffff" stroke-width="1.8" />
+  <path d="M 465,498 C 465,490 555,490 555,498" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.25" stroke-dasharray="3,3" />
+
+  
+  <ellipse cx="510" cy="355" rx="52" ry="14" stroke="#ffffff" stroke-width="1.8" />
+  
+  <ellipse cx="510" cy="356" rx="46" ry="12" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.7" />
+  <ellipse cx="510" cy="375" rx="42" ry="10" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.75" />
+  <path d="M 490,375 C 505,372 520,377 530,373" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+
+  
+  <line x1="458" y1="355" x2="465" y2="498" stroke="#ffffff" stroke-width="2.2" />
+  <line x1="562" y1="355" x2="555" y2="498" stroke="#ffffff" stroke-width="2.0" />
+  
+  <line x1="457" y1="352" x2="464" y2="500" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.4" />
+  <line x1="563" y1="354" x2="556" y2="499" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.4" />
+
+  
+  <line x1="500" y1="369" x2="498" y2="503" stroke="#ffffff" stroke-width="1.0" stroke-opacity="0.6" />
+  <line x1="535" y1="366" x2="530" y2="501" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.35" />
+
+  
+  <path d="M 461,435 C 490,446 535,444 559,433" stroke="#ffffff" stroke-width="1.1" stroke-opacity="0.8" />
+  <path d="M 461,437 C 492,448 534,446 559,435" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" />
+  
+  <line x1="468" y1="460" x2="480" y2="480" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.3" />
+  <line x1="478" y1="460" x2="490" y2="480" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.3" />
+  <line x1="488" y1="460" x2="500" y2="480" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.3" />
+
+  
+  
+  <polyline points="560,375 625,395 615,465 557,472" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+  
+  <polyline points="559,390 608,405 601,452 557,458" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.8" />
+  
+  <line x1="625" y1="395" x2="638" y2="399" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <line x1="615" y1="465" x2="628" y2="470" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <polyline points="627,397 618,467" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.4" />
+
+
+  
+  
+  <path d="M 255,405 C 245,360 220,320 235,265 C 248,220 285,185 295,140 C 305,95 285,60 300,20" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="5,4" stroke-opacity="0.75" />
+  <path d="M 250,402 C 238,355 210,318 228,260 C 242,215 278,180 288,135 C 298,90 278,55 292,15" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="3,5" stroke-opacity="0.35" />
+
+  
+  <path d="M 275,410 C 280,370 260,335 270,290 C 282,245 325,210 335,160 C 342,125 330,85 345,40" stroke="#ffffff" stroke-width="0.9" stroke-dasharray="6,4" stroke-opacity="0.6" />
+
+  
+  <path d="M 505,350 C 495,305 460,265 440,225 C 415,175 365,150 350,105 C 340,75 355,45 348,15" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="5,4" stroke-opacity="0.75" />
+  <path d="M 515,348 C 510,300 475,260 452,220 C 428,170 378,145 362,100 C 352,70 368,40 358,12" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="2,4" stroke-opacity="0.35" />
+
+  
+  <path d="M 525,352 C 540,310 525,270 495,230 C 465,190 425,165 410,120 C 395,75 420,40 405,10" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="4,4" stroke-opacity="0.5" />
+
+  
+  <path d="M 335,180 C 355,145 375,130 365,90 C 358,60 380,35 375,10" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="3,3" stroke-opacity="0.45" />
+  <path d="M 315,150 C 330,125 340,110 330,75 C 322,48 335,28 330,10" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,3" stroke-opacity="0.3" />
+  <path d="M 370,140 C 350,115 345,95 355,65 C 362,40 350,20 355,5" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="4,4" stroke-opacity="0.35" />
+
+
+  
+  
+  <g stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4">
+    <line x1="255" y1="412" x2="265" y2="412" />
+    <line x1="260" y1="407" x2="260" y2="417" />
+    <line x1="505" y1="355" x2="515" y2="355" />
+    <line x1="510" y1="350" x2="510" y2="360" />
+  </g>
+
+  
+  <path d="M 225,385 C 235,375 250,372 265,378" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" stroke-dasharray="2,2" />
+  <path d="M 480,335 C 492,326 508,324 522,330" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" stroke-dasharray="2,2" />
+
+  
+  <text x="60" y="740" fill="#ffffff" font-family="monospace" font-size="13" letter-spacing="2" fill-opacity="0.65">FIG. 01 — STONEWARE &amp; PORCELAIN</text>
+  <text x="60" y="760" fill="#ffffff" font-family="monospace" font-size="11" letter-spacing="1.5" fill-opacity="0.35">WINDOWSILL STUDY / NATURAL CONVECTION</text>
+</svg>
