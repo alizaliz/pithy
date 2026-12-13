@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-12-2345",
+  "date": "2026-12-12",
+  "slot": "2345",
+  "text": "Nature uses only the longest threads to weave her patterns, so each small piece of her fabric reveals the organization of the entire tapestry.",
+  "author": "Richard Feynman",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Richard_Feynman",
+  "sentiment": "Wonder",
+  "visual_brief": "A precise engineering schematic showing a cross-section of woven fabric where individual threads extend outward into vast harmonic wave patterns and orbital trajectories. Crisp white orthographic projection lines, dimension marks, and dashed construction rays link the micro-weave to the macro-cosmos against pure black.",
+  "alt": "Engineering diagram of woven threads extending into cosmic harmonic wave patterns.",
+  "image": "data/images/2026-12-12-2345.svg",
+  "image_method": "llm"
+}
