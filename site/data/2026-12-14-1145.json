@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-14-1145",
+  "date": "2026-12-14",
+  "slot": "1145",
+  "text": "Expect only what happens in the fight. That way you'll never be surprised.",
+  "author": "Frank Herbert",
+  "work": "Dune",
+  "origin": "https://en.wikiquote.org/wiki/Dune",
+  "sentiment": "Martial Arts",
+  "visual_brief": "A precision engineering drawing of a balanced triple-axis gimbal gyroscope, showing concentric brass-style rings and a spinning central rotor. Fine circular motion arrows and dashed alignment axes indicate freedom of deflection in any direction.",
+  "alt": "Engineering schematic of a three-axis gimbal gyroscope with rotational motion arrows",
+  "image": "data/images/2026-12-14-1145.svg",
+  "image_method": "llm"
+}
