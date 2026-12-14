@@ -1,14 +1,19 @@
 {
-  "id": "2026-12-13-1145",
+  "id": "2026-12-13-2345",
   "date": "2026-12-13",
-  "slot": "1145",
-  "text": "We used to build civilizations. Now we build shopping malls.",
-  "author": "Bill Bryson",
+  "slot": "2345",
+  "text": "Measured against the vast backdrop of geologic time, the whole era of man seems but a moment-but how portentous a moment!",
+  "author": "Rachel Carson",
   "work": null,
-  "origin": "https://en.wikiquote.org/wiki/Bill_Bryson",
-  "sentiment": "Wry",
-  "visual_brief": "A precise architectural elevation drawing in fine white linework, comparing two structures at identical scale: on the left, a classical ruined temple with fluted columns and a pediment; on the right, a sprawling flat-roofed big-box retail unit with rooftop HVAC chillers, loading docks, and painted asphalt parking bays.",
-  "alt": "White-line architectural elevation comparing a classical temple to a suburban shopping center.",
-  "image": "data/images/2026-12-13-1145.svg",
-  "image_method": "llm"
+  "origin": "https://en.wikiquote.org/wiki/Rachel_Carson",
+  "sentiment": "Melancholic",
+  "visual_brief": "A precise geological cross-section drawing of deep sedimentary strata, rendered in clean technical linework. Thin, dense parallel stratum layers stretch downward across the sheet, with fine orthographic dimension tick marks and depth indicators, while the topmost fraction of a millimeter is isolated by a delicate extension line and callout bracket.",
+  "alt": "Technical cross section drawing of deep geological strata with depth measurements",
+  "image": "data/images/2026-12-13-2345.svg",
+  "image_method": "llm",
+  "errors": {
+    "image": [
+      "invalid XML: not well-formed (invalid token): line 83, column 9"
+    ]
+  }
 }
