@@ -1,20 +1,25 @@
 {
-  "id": "2026-12-14-2345",
-  "date": "2026-12-14",
-  "slot": "2345",
-  "text": "Waste no more time arguing what a good man should be. Be one.",
-  "author": "Marcus Aurelius",
-  "work": "Meditations",
-  "origin": "https://en.wikiquote.org/wiki/Marcus_Aurelius",
-  "sentiment": "Motivational",
-  "visual_brief": "An industrial design sketch in confident white perspective lines on a black field, showing a hardened steel wedge driven into an unhewn stone block. A single downward vector arrow indicates the driving impact, with clean, decisive fracture lines propagating outward through the dense mass.",
-  "alt": "White line sketch of a steel wedge splitting a dense stone block.",
-  "image": "data/images/2026-12-14-2345.svg",
-  "image_method": "llm",
+  "id": "2026-12-15-1145",
+  "date": "2026-12-15",
+  "slot": "1145",
+  "text": "The strongest of all warriors are these two — Time and Patience.",
+  "author": "Leo Tolstoy",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
+  "sentiment": "Political",
+  "visual_brief": "An abstract precision instrument evoking: political, as an engineering drawing",
+  "alt": "Technical line drawing of a precision instrument",
+  "image": "data/images/2026-12-15-1145.svg",
+  "image_method": "fallback",
   "errors": {
-    "image": [
-      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+    "curator": [
+      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ],
+    "image": [
+      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     ]
   }
 }
