@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-15-2345",
+  "date": "2026-12-15",
+  "slot": "2345",
+  "text": "You are pooped and demoralized. Why wouldn't you be? Of course it is exhausting, having to reason all the time in a universe which wasn't meant to be reasonable.",
+  "author": "Kurt Vonnegut",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Kurt_Vonnegut",
+  "sentiment": "Tender",
+  "visual_brief": "A precise engineering drawing showing an orthographic cross-section of a classic dewar vessel, detailing the vacuum insulation cavity, glass wall thicknesses, and delicate support spacers. Dimension lines and callout arrows indicate the thermal barrier that protects the sheltered interior volume from the surrounding environment.",
+  "alt": "Engineering cross-section of a vacuum flask showing insulation layers and thermal barrier",
+  "image": "data/images/2026-12-15-2345.svg",
+  "image_method": "llm"
+}
