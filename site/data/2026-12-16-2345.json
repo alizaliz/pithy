@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-16-2345",
+  "date": "2026-12-16",
+  "slot": "2345",
+  "text": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
+  "author": "Richard Feynman",
+  "work": "Cargo Cult Science",
+  "origin": "baked",
+  "sentiment": "Piques interest",
+  "visual_brief": "A precise engineering schematic of an optical bench, showing a collimated beam emitter directed through a sequence of angled surface-mirrors that loop the path back into its own detector aperture. Orthographic views show the internal ray tracings, micrometer adjustment screws, and dashed lines marking the deceptive closed loop.",
+  "alt": "Engineering schematic of an optical beam looping back into its emitter",
+  "image": "data/images/2026-12-16-2345.svg",
+  "image_method": "llm"
+}
