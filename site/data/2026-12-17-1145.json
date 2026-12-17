@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-17-1145",
+  "date": "2026-12-17",
+  "slot": "1145",
+  "text": "\"It is often said that before you die your life passes before your eyes. This is in fact true. It's called living.\"",
+  "author": "Terry Pratchett",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Terry_Pratchett",
+  "sentiment": "Wry",
+  "visual_brief": "An engineering drawing in crisp white linework of a mechanical strip-chart recorder shown in top orthographic view. A continuous scroll of graph paper unspools steadily from one cylindrical drum to another beneath a delicate pivoting stylus, with fine directional arrows indicating the slow, unbroken feed of the tape.",
+  "alt": "Engineering diagram of a mechanical chart recorder unspooling a paper strip",
+  "image": "data/images/2026-12-17-1145.svg",
+  "image_method": "llm"
+}
