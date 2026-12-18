@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#000000" />
+
+  <defs>
+    
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 7 5 L 1 8 Z" fill="#ffffff" stroke="none" />
+    </marker>
+    <marker id="arrow-dim" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M 0 2 L 8 5 L 0 8 Z" fill="#ffffff" stroke="none" />
+    </marker>
+    <marker id="ray-arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 2 3 L 7 5 L 2 7 Z" fill="#d0d0d0" stroke="none" />
+    </marker>
+  </defs>
+
+  
+  <rect x="25" y="25" width="750" height="750" fill="none" stroke="#ffffff" stroke-width="1.5" />
+  <rect x="30" y="30" width="740" height="740" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.6" />
+  <line x1="395" y1="30" x2="395" y2="770" stroke="#ffffff" stroke-width="0.75" stroke-dasharray="8,4" />
+  <line x1="25" y1="520" x2="395" y2="520" stroke="#ffffff" stroke-width="0.75" />
+
+  
+  <path d="M 20 40 L 40 40 M 40 20 L 40 40" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  <path d="M 780 40 L 760 40 M 760 20 L 760 40" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  <path d="M 20 760 L 40 760 M 40 780 L 40 760" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  <path d="M 780 760 L 760 760 M 760 780 L 760 760" fill="none" stroke="#ffffff" stroke-width="0.75" />
+
+  
+  
+  
+  
+
+  
+  <line x1="60" y1="270" x2="360" y2="270" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.7" />
+  <line x1="210" y1="110" x2="210" y2="430" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.7" />
+  <circle cx="210" cy="270" r="145" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,4" stroke-opacity="0.5" />
+  <circle cx="210" cy="270" r="28" fill="none" stroke="#ffffff" stroke-width="0.75" stroke-opacity="0.8" />
+
+  
+  
+  
+  <polygon points="210,193 233,206.5 233,233.5 210,247 187,233.5 187,206.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="253.3,218 276.3,231.5 276.3,258.5 253.3,272 230.3,258.5 230.3,231.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="253.3,268 276.3,281.5 276.3,308.5 253.3,322 230.3,308.5 230.3,281.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="210,293 233,306.5 233,333.5 210,347 187,333.5 187,306.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="166.7,268 189.7,281.5 189.7,308.5 166.7,322 143.7,308.5 143.7,281.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="166.7,218 189.7,231.5 189.7,258.5 166.7,272 143.7,258.5 143.7,231.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  
+  <polygon points="210,143 233,156.5 233,183.5 210,197 187,183.5 187,156.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="253.3,168 276.3,181.5 276.3,208.5 253.3,222 230.3,208.5 230.3,181.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="296.6,193 319.6,206.5 319.6,233.5 296.6,247 273.6,233.5 273.6,206.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="296.6,243 319.6,256.5 319.6,283.5 296.6,297 273.6,283.5 273.6,256.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="296.6,293 319.6,306.5 319.6,333.5 296.6,347 273.6,333.5 273.6,306.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="253.3,318 276.3,331.5 276.3,358.5 253.3,372 230.3,358.5 230.3,331.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="210,343 233,356.5 233,383.5 210,397 187,383.5 187,356.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="166.7,318 189.7,331.5 189.7,358.5 166.7,372 143.7,358.5 143.7,331.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="123.4,293 146.4,306.5 146.4,333.5 123.4,347 100.4,333.5 100.4,306.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="123.4,243 146.4,256.5 146.4,283.5 123.4,297 100.4,283.5 100.4,256.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="123.4,193 146.4,206.5 146.4,233.5 123.4,247 100.4,233.5 100.4,206.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="166.7,168 189.7,181.5 189.7,208.5 166.7,222 143.7,208.5 143.7,181.5" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  <circle cx="210" cy="170" r="3" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="296.6" cy="220" r="3" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="296.6" cy="320" r="3" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="210" cy="370" r="3" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="123.4" cy="320" r="3" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="123.4" cy="220" r="3" fill="none" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  <path d="M 285 210 A 18 18 0 0 1 310 215" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+  <path d="M 310 330 A 18 18 0 0 1 285 335" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+  <path d="M 198 380 A 18 18 0 0 1 222 380" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+  <path d="M 115 310 A 18 18 0 0 1 135 328" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+  <path d="M 135 212 A 18 18 0 0 1 115 230" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+  <path d="M 222 160 A 18 18 0 0 1 198 160" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+
+  
+  <line x1="100.4" y1="418" x2="319.6" y2="418" stroke="#ffffff" stroke-width="0.8" marker-start="url(#arrow-dim)" marker-end="url(#arrow-dim)" />
+  <line x1="100.4" y1="347" x2="100.4" y2="426" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.6" />
+  <line x1="319.6" y1="347" x2="319.6" y2="426" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.6" />
+
+  
+  
+  
+  
+  <line x1="50" y1="640" x2="370" y2="640" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.7" />
+
+  
+  <path d="M 100 560 Q 140 635 155 636" fill="none" stroke="#ffffff" stroke-width="1.6" />
+  <path d="M 155 644 Q 140 645 100 720" fill="none" stroke="#ffffff" stroke-width="1.6" />
+  
+  <path d="M 96 556 Q 138 634 153 635" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="3,3" stroke-opacity="0.5" />
+  
+  <path d="M 92 570 C 88 560 96 550 106 552" fill="none" stroke="#ffffff" stroke-width="1" marker-end="url(#arrow)" />
+
+  
+  <line x1="145" y1="630" x2="320" y2="600" stroke="#ffffff" stroke-width="0.9" />
+  <line x1="145" y1="650" x2="320" y2="680" stroke="#ffffff" stroke-width="0.9" />
+  <path d="M 325 615 Q 315 640 325 665" fill="none" stroke="#ffffff" stroke-width="1.8" />
+  <rect x="325" y="635" width="8" height="10" fill="none" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  <line x1="50" y1="580" x2="120" y2="580" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="4,3" stroke-opacity="0.7" />
+  <line x1="120" y1="580" x2="321" y2="630" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="4,3" stroke-opacity="0.9" marker-end="url(#ray-arrow)" />
+  <line x1="321" y1="630" x2="160" y2="640" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="3,3" stroke-opacity="0.8" />
+
+  <line x1="50" y1="700" x2="120" y2="700" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="4,3" stroke-opacity="0.7" />
+  <line x1="120" y1="700" x2="321" y2="650" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="4,3" stroke-opacity="0.9" marker-end="url(#ray-arrow)" />
+  <line x1="321" y1="650" x2="160" y2="640" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="3,3" stroke-opacity="0.8" />
+
+  
+  <line x1="110" y1="550" x2="125" y2="570" stroke="#ffffff" stroke-width="0.8" />
+  <line x1="105" y1="554" x2="115" y2="546" stroke="#ffffff" stroke-width="0.8" />
+  <line x1="110" y1="730" x2="125" y2="710" stroke="#ffffff" stroke-width="0.8" />
+  <line x1="105" y1="726" x2="115" y2="734" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  
+  
+  
+  
+
+  
+  
+  <line x1="430" y1="70" x2="470" y2="475" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="6,4" stroke-opacity="0.5" />
+  <circle cx="470" cy="475" r="2" fill="none" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  <line x1="510" y1="65" x2="528" y2="505" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="6,4" stroke-opacity="0.5" />
+  <circle cx="528" cy="505" r="2" fill="none" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  <line x1="580" y1="60" x2="580" y2="170" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="6,4" stroke-opacity="0.5" />
+
+  
+  <line x1="650" y1="65" x2="632" y2="505" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="6,4" stroke-opacity="0.5" />
+  <circle cx="632" cy="505" r="2" fill="none" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  <line x1="730" y1="70" x2="690" y2="475" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="6,4" stroke-opacity="0.5" />
+  <circle cx="690" cy="475" r="2" fill="none" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  <ellipse cx="580" cy="180" rx="34" ry="12" fill="none" stroke="#ffffff" stroke-width="1.8" />
+  <ellipse cx="580" cy="180" rx="20" ry="7" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <line x1="580" y1="145" x2="580" y2="180" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="4,2" />
+  <polygon points="575,170 585,170 588,185 572,185" fill="none" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  
+  <line x1="450" y1="480" x2="570" y2="188" stroke="#ffffff" stroke-width="1.2" />
+  <line x1="452" y1="483" x2="572" y2="190" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.5" />
+  
+  <line x1="710" y1="480" x2="590" y2="188" stroke="#ffffff" stroke-width="1.2" />
+  <line x1="708" y1="483" x2="588" y2="190" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.5" />
+  
+  <line x1="580" y1="400" x2="580" y2="192" stroke="#ffffff" stroke-width="1.2" />
+  
+  <circle cx="450" cy="480" r="3" fill="none" stroke="#ffffff" stroke-width="1" />
+  <circle cx="710" cy="480" r="3" fill="none" stroke="#ffffff" stroke-width="1" />
+  <circle cx="580" cy="400" r="3" fill="none" stroke="#ffffff" stroke-width="1" />
+
+  
+  <line x1="470" y1="475" x2="568" y2="188" stroke="#ffffff" stroke-width="0.9" stroke-dasharray="5,3" marker-end="url(#ray-arrow)" />
+  <line x1="528" y1="505" x2="574" y2="190" stroke="#ffffff" stroke-width="0.9" stroke-dasharray="5,3" marker-end="url(#ray-arrow)" />
+  <line x1="632" y1="505" x2="586" y2="190" stroke="#ffffff" stroke-width="0.9" stroke-dasharray="5,3" marker-end="url(#ray-arrow)" />
+  <line x1="690" y1="475" x2="592" y2="188" stroke="#ffffff" stroke-width="0.9" stroke-dasharray="5,3" marker-end="url(#ray-arrow)" />
+  <line x1="580" y1="420" x2="580" y2="192" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="5,3" />
+  <line x1="580" y1="565" x2="580" y2="192" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="5,3" />
+
+  
+  <line x1="572" y1="188" x2="578" y2="480" stroke="#ffffff" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.85" />
+  <line x1="588" y1="188" x2="582" y2="480" stroke="#ffffff" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.85" />
+
+  
+  <ellipse cx="580" cy="485" rx="155" ry="85" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="4,4" stroke-opacity="0.4" />
+  <ellipse cx="580" cy="485" rx="90" ry="50" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="4,4" stroke-opacity="0.4" />
+  <ellipse cx="580" cy="485" rx="26" ry="14" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  
+  
+  <polygon points="580,395 604,402 604,420 580,427 556,420 556,402" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  
+  <polygon points="580,545 606,555 606,578 580,587 554,578 554,555" fill="none" stroke="#ffffff" stroke-width="1.4" />
+  
+  
+  <polygon points="536,422 560,430 560,450 536,458 512,450 512,430" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="624,422 648,430 648,450 624,458 600,450 600,430" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="534,510 560,520 560,542 534,551 508,542 508,520" fill="none" stroke="#ffffff" stroke-width="1.3" />
+  
+  <polygon points="626,510 652,520 652,542 626,551 600,542 600,520" fill="none" stroke="#ffffff" stroke-width="1.3" />
+
+  
+  
+  <polygon points="492,438 516,446 516,468 492,476 468,468 468,446" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="450,465 474,475 474,498 450,508 426,498 426,475" fill="none" stroke="#ffffff" stroke-width="1.3" />
+  
+  <polygon points="490,525 514,537 514,560 490,570 466,560 466,537" fill="none" stroke="#ffffff" stroke-width="1.3" />
+
+  
+  <polygon points="668,438 692,446 692,468 668,476 644,468 644,446" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  <polygon points="710,465 734,475 734,498 710,508 686,498 686,475" fill="none" stroke="#ffffff" stroke-width="1.3" />
+  
+  <polygon points="670,525 694,537 694,560 670,570 646,560 646,537" fill="none" stroke="#ffffff" stroke-width="1.3" />
+
+  
+  <polygon points="536,565 562,576 562,600 536,610 510,600 510,576" fill="none" stroke="#ffffff" stroke-width="1.4" />
+  <polygon points="624,565 650,576 650,600 624,610 598,600 598,576" fill="none" stroke="#ffffff" stroke-width="1.4" />
+
+  
+  <polygon points="538,368 562,375 562,393 538,400 514,393 514,375" fill="none" stroke="#ffffff" stroke-width="1.1" />
+  <polygon points="622,368 646,375 646,393 622,400 598,393 598,375" fill="none" stroke="#ffffff" stroke-width="1.1" />
+
+  
+  <polygon points="446,455 470,465 470,488 446,498 422,488 422,465" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="2,3" stroke-opacity="0.6" />
+  <polygon points="714,455 738,465 738,488 714,498 690,488 690,465" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="2,3" stroke-opacity="0.6" />
+  <polygon points="578,555 604,566 604,588 578,598 552,588 552,566" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="2,3" stroke-opacity="0.6" />
+
+  
+  
+  <path d="M 430 460 C 434 445 448 444 456 454" fill="none" stroke="#ffffff" stroke-width="1.4" marker-end="url(#arrow)" />
+  <path d="M 458 520 C 452 530 442 532 436 525" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+
+  
+  <path d="M 730 460 C 726 445 712 444 704 454" fill="none" stroke="#ffffff" stroke-width="1.4" marker-end="url(#arrow)" />
+  <path d="M 702 520 C 708 530 718 532 724 525" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+
+  
+  <path d="M 572 612 C 576 620 584 620 588 612" fill="none" stroke="#ffffff" stroke-width="1.3" marker-end="url(#arrow)" />
+  <line x1="580" y1="587" x2="580" y2="618" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="2,2" />
+
+  
+  <path d="M 460 520 L 510 615 M 510 615 L 580 630 M 580 630 L 650 615 M 650 615 L 700 520" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.5" />
+  <line x1="450" y1="508" x2="460" y2="520" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.5" />
+  <line x1="710" y1="508" x2="700" y2="520" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.5" />
+  <line x1="536" y1="610" x2="540" y2="635" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.5" />
+  <line x1="624" y1="610" x2="620" y2="635" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.5" />
+  <line x1="540" y1="635" x2="620" y2="635" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.5" />
+
+  
+  <circle cx="510" cy="615" r="2.5" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="580" cy="630" r="2.5" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="650" cy="615" r="2.5" fill="none" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  <line x1="580" y1="120" x2="580" y2="650" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.6" />
+  <ellipse cx="580" cy="290" rx="36" ry="12" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,4" stroke-opacity="0.4" />
+  <ellipse cx="580" cy="370" rx="58" ry="18" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,4" stroke-opacity="0.4" />
+
+  
+  
+  
+  <text x="50" y="65" font-family="monospace" font-size="13" fill="#ffffff" letter-spacing="1.5">PRIMARY APERTURE</text>
+  <text x="420" y="65" font-family="monospace" font-size="13" fill="#ffffff" letter-spacing="1.5">RAY CONVERGENCE</text>
+  <text x="50" y="505" font-family="monospace" font-size="13" fill="#ffffff" letter-spacing="1.5">SEGMENT ALIGNMENT</text>
+
+  
+  <line x1="50" y1="74" x2="195" y2="74" stroke="#ffffff" stroke-width="0.75" />
+  <line x1="420" y1="74" x2="550" y2="74" stroke="#ffffff" stroke-width="0.75" />
+  <line x1="50" y1="514" x2="200" y2="514" stroke="#ffffff" stroke-width="0.75" />
+
+  
+  <line x1="395" y1="270" x2="405" y2="270" stroke="#ffffff" stroke-width="0.75" />
+  <line x1="395" y1="485" x2="405" y2="485" stroke="#ffffff" stroke-width="0.75" />
+  <line x1="210" y1="745" x2="210" y2="755" stroke="#ffffff" stroke-width="0.75" />
+  <line x1="580" y1="745" x2="580" y2="755" stroke="#ffffff" stroke-width="0.75" />
+
+</svg>
