@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-18-2345",
+  "date": "2026-12-18",
+  "slot": "2345",
+  "text": "Independence is for the very few; it is a privilege of the strong.",
+  "author": "Friedrich Nietzsche",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Friedrich_Nietzsche",
+  "sentiment": "Motivational",
+  "visual_brief": "An orthographic engineering drawing of a solitary, self-supporting cantilever tower anchored deep into a sheer bedrock shelf. White dimension lines, structural cross-section hatching, and outward force vectors indicate the high-tensile resistance holding it stable over an empty abyss.",
+  "alt": "Engineering schematic of a self-supporting cantilever tower anchored over a drop.",
+  "image": "data/images/2026-12-18-2345.svg",
+  "image_method": "llm"
+}
