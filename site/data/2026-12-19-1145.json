@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-19-1145",
+  "date": "2026-12-19",
+  "slot": "1145",
+  "text": "Gods don't like people not doing much work. People who aren't busy all the time might start to think.",
+  "author": "Terry Pratchett",
+  "work": "Small Gods",
+  "origin": "baked",
+  "sentiment": "Political",
+  "visual_brief": "A precise engineering drawing in elevation of an industrial centrifugal governor coupled to a heavy flywheel, with rotational arrows indicating relentless, uniform motion. Fine dimension lines and section callouts detail the weighted arms forced outward by continuous, unchanging speed.",
+  "alt": "White-on-black technical schematic of a spinning centrifugal governor mechanism",
+  "image": "data/images/2026-12-19-1145.svg",
+  "image_method": "llm"
+}
