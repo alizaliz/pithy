@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-20-1145",
+  "date": "2026-12-20",
+  "slot": "1145",
+  "text": "We were the first human beings who would never see anything for the first time.",
+  "author": "Gillian Flynn",
+  "work": "Gone Girl",
+  "origin": "baked",
+  "sentiment": "Piques interest",
+  "visual_brief": "A precise engineering cross-section of an elaborate multi-element camera lens assembly, showing concentric optical glass elements, aperture blades, and fine ray-tracing lines refracting through each surface to focus on a sensor plane.",
+  "alt": "Engineering cross-section of a complex optical camera lens assembly",
+  "image": "data/images/2026-12-20-1145.svg",
+  "image_method": "llm"
+}
