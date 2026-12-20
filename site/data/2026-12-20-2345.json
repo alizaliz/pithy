@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-20-2345",
+  "date": "2026-12-20",
+  "slot": "2345",
+  "text": "When you bow deeply to the universe, it bows back; when you call out the name of God, it echoes inside you.",
+  "author": "Morihei Ueshiba",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Morihei_Ueshiba",
+  "sentiment": "Tender",
+  "visual_brief": "An engineering schematic of two acoustic tuning forks mounted on wooden resonator boxes, facing one another across an empty expanse. Concentric dashed arcs and subtle directional arrows show sound waves radiating outward from one and gently exciting the second in sympathetic resonance.",
+  "alt": "Engineering line drawing of two acoustic tuning forks facing each other in resonance",
+  "image": "data/images/2026-12-20-2345.svg",
+  "image_method": "llm"
+}
