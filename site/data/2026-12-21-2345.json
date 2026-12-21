@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-21-2345",
+  "date": "2026-12-21",
+  "slot": "2345",
+  "text": "Modern science has been a voyage into the unknown, with a lesson in humility waiting at every stop. Many passengers would rather have stayed home.",
+  "author": "Carl Sagan",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Carl_Sagan",
+  "sentiment": "Wonder",
+  "visual_brief": "A precise engineering drawing of an interstellar probe crossing a charted boundary into deep space, rendered with fine white construction lines and distance callouts on pure black. Directional vectors and orbital arcs indicate its trajectory outward, while its dish antenna remains aligned with a faint, distant origin point.",
+  "alt": "Engineering line drawing of a space probe crossing an orbital boundary into darkness.",
+  "image": "data/images/2026-12-21-2345.svg",
+  "image_method": "llm"
+}
