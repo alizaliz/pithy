@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-21-1145",
+  "date": "2026-12-21",
+  "slot": "1145",
+  "text": "This is your life, and it's ending one minute at a time.",
+  "author": "The Narrator",
+  "work": "Fight Club",
+  "origin": "baked",
+  "sentiment": "Melancholic",
+  "visual_brief": "A precise engineering drawing of a clock's deadbeat escapement mechanism in orthographic view, rendered in crisp white lines with subtle dimension ticks. Faint directional arrows indicate the slow, periodic rocking of the pallet fork as it releases the escape wheel tooth by tooth.",
+  "alt": "Engineering drawing of a clock escapement mechanism releasing a gear tooth.",
+  "image": "data/images/2026-12-21-1145.svg",
+  "image_method": "llm"
+}
