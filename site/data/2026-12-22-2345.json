@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-22-2345",
+  "date": "2026-12-22",
+  "slot": "2345",
+  "text": "What often prevents us from abandoning ourselves to one vice is that we have several.",
+  "author": "François de La Rochefoucauld",
+  "work": "Maxims",
+  "origin": "https://en.wikiquote.org/wiki/Fran%C3%A7ois_de_La_Rochefoucauld",
+  "sentiment": "Wry",
+  "visual_brief": "Precise engineering diagram of a complex mechanical governor held in a standstill by several competing, off-balance counterweights and tension springs pulling in opposing directions. Thin white lines, centerlines, and curved force vectors on pure black depict the accidental, precarious equilibrium.",
+  "alt": "White-line engineering schematic of opposing mechanical counterweights locked in equilibrium.",
+  "image": "data/images/2026-12-22-2345.svg",
+  "image_method": "llm"
+}
