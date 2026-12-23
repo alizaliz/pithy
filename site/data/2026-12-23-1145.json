@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-23-1145",
+  "date": "2026-12-23",
+  "slot": "1145",
+  "text": "Whether you can observe a thing or not depends on the theory which you use. It is the theory which decides what can be observed.",
+  "author": "Albert Einstein",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Albert_Einstein",
+  "sentiment": "Philosophical",
+  "visual_brief": "A precise optical engineering schematic of a multi-stage lens and filter bench. Uncollimated light enters from the left, passing through selective diffraction gratings and polarized apertures, resolving into isolated geometric interference fringes on an orthographic target plane, with ray paths and focal distances marked by fine dimension lines and motion arrows.",
+  "alt": "Optical engineering schematic of ray paths passing through selective aperture filters.",
+  "image": "data/images/2026-12-23-1145.svg",
+  "image_method": "llm",
+  "errors": {
+    "image": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
+}
