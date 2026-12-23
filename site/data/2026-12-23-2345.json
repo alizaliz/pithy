@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-23-2345",
+  "date": "2026-12-23",
+  "slot": "2345",
+  "text": "You would become the things you pretend to defend against.",
+  "author": "Brandon Sanderson",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Brandon_Sanderson",
+  "sentiment": "Political",
+  "visual_brief": "Architectural plan and cross-section of an imposing star-shaped fortress wall that curls inward in a continuous geometric spiral, terminating in a central, windowless prison cell. Rendered in a crisp drafting style with delicate dimension lines, hatch patterns for thick masonry, and faint centerlines.",
+  "alt": "Architectural blueprint of a fortress wall spiraling inward to a solitary cell",
+  "image": "data/images/2026-12-23-2345.svg",
+  "image_method": "llm"
+}

@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 7 5 L 1 8 Z" fill="#ffffff" stroke="none" />
+    </marker>
+    <marker id="dim-tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <line x1="2" y1="8" x2="8" y2="2" stroke="#ffffff" stroke-width="1.2" />
+    </marker>
+    
+    <pattern id="hatch-dense" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ffffff" stroke-width="0.75" stroke-opacity="0.8" />
+    </pattern>
+    <pattern id="hatch-subsoil" width="12" height="12" patternTransform="rotate(-30 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" />
+      <circle cx="6" cy="6" r="0.7" fill="#ffffff" fill-opacity="0.5" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="800" height="800" fill="#000000" />
+
+  
+  <rect x="25" y="25" width="750" height="750" fill="none" stroke="#ffffff" stroke-width="1.5" />
+  <rect x="30" y="30" width="740" height="740" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.6" />
+  
+  
+  <line x1="30" y1="520" x2="770" y2="520" stroke="#ffffff" stroke-width="0.75" stroke-dasharray="8,4" stroke-opacity="0.7" />
+
+  
+  <g stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5">
+    <line x1="20" y1="25" x2="35" y2="25" />
+    <line x1="25" y1="20" x2="25" y2="35" />
+    <line x1="765" y1="25" x2="780" y2="25" />
+    <line x1="775" y1="20" x2="775" y2="35" />
+    <line x1="20" y1="775" x2="35" y2="775" />
+    <line x1="25" y1="760" x2="25" y2="780" />
+    <line x1="765" y1="775" x2="780" y2="775" />
+    <line x1="775" y1="760" x2="775" y2="780" />
+  </g>
+
+  
+  <text x="50" y="60" font-family="monospace" font-size="13" fill="#ffffff" letter-spacing="2">PLAN: LABYRINTHINE REDOUBT</text>
+  <text x="50" y="545" font-family="monospace" font-size="13" fill="#ffffff" letter-spacing="2">SECTION A - A</text>
+  <text x="360" y="260" font-family="monospace" font-size="11" fill="#ffffff" letter-spacing="1">CENTRAL CELL</text>
+
+  
+  
+  
+  
+
+  
+  <g stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.25">
+    <circle cx="400" cy="275" r="215" stroke-dasharray="3,6" fill="none" />
+    <circle cx="400" cy="275" r="170" stroke-dasharray="3,6" fill="none" />
+    <circle cx="400" cy="275" r="125" stroke-dasharray="3,6" fill="none" />
+    <circle cx="400" cy="275" r="80" stroke-dasharray="3,6" fill="none" />
+    <circle cx="400" cy="275" r="35" stroke-dasharray="3,6" fill="none" />
+    
+    
+    <polygon points="400,60 552,123 615,275 552,427 400,490 248,427 185,275 248,123" fill="none" stroke-dasharray="2,4" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.6" stroke-dasharray="16,3,3,3">
+    <line x1="150" y1="275" x2="650" y2="275" />
+    <line x1="400" y1="50" x2="400" y2="500" />
+    <line x1="223" y1="98" x2="577" y2="452" />
+    <line x1="223" y1="452" x2="577" y2="98" />
+  </g>
+
+  
+  <path d="M 400,45            L 470,105 L 565,80 L 580,180 L 665,225 L 620,320 L 665,410 L 565,435 L 530,520 L 420,480            L 360,535 L 270,470 L 195,500 L 190,400 L 115,350 L 175,270 L 130,180 L 225,160 L 240,65 L 340,110 Z" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" stroke-dasharray="4,3" />
+
+  
+  
+  <path d="M 400,70             L 445,120 L 535,100 L 545,185 L 625,225 L 585,305 L 620,385 L 535,405 L 505,480 L 405,445             L 350,495 L 275,440 L 205,465 L 200,380 L 130,335 L 185,265 L 145,190 L 230,170 L 245,90 L 335,130 Z" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  <path d="M 400,82            L 440,126 L 521,108 L 530,182 L 602,217 L 567,288 L 600,360 L 526,377 L 498,443 L 410,412            L 362,455 L 297,407 L 236,428 L 231,354 L 171,315 L 219,254 L 185,189 L 258,172 L 271,102 L 350,137            L 395,95 Z" fill="url(#hatch-dense)" stroke="#ffffff" stroke-width="1.8" />
+
+  
+  <path d="M 395,115            L 435,152 L 495,138 L 500,195 L 550,225 L 520,278 L 548,335 L 488,350 L 465,402 L 395,375            L 355,410 L 305,372 L 255,388 L 252,330 L 205,298 L 245,248 L 218,198 L 275,185 L 285,130 L 350,158            L 388,125" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  <path d="M 388,125            C 480,130 520,180 520,255            C 520,330 470,380 400,380            C 330,380 275,335 275,270            C 275,215 315,175 365,175            C 415,175 450,210 450,260            C 450,305 420,335 380,335            C 345,335 320,310 320,275            C 320,248 340,228 368,228            C 392,228 408,245 408,270" fill="none" stroke="#ffffff" stroke-width="2.2" />
+
+  
+  <path d="M 384,142            C 460,148 498,190 498,255            C 498,315 455,358 400,358            C 345,358 298,320 298,270            C 298,228 330,195 370,195            C 402,195 428,220 428,258            C 428,290 405,312 378,312            C 358,312 342,295 342,275            C 342,260 355,248 370,248            C 380,248 388,258 388,270" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="6,2" />
+
+  
+  <path d="M 400,380 L 400,358 M 460,350 L 445,335 M 510,300 L 490,290 M 520,250 L 498,250            M 505,200 L 485,208 M 460,160 L 448,175 M 410,135 L 405,152 M 350,140 L 355,160            M 300,160 L 312,180 M 278,210 L 298,220 M 275,260 L 298,260 M 285,310 L 305,300            M 320,355 L 332,340 M 360,375 L 368,355 M 435,320 L 420,305 M 445,260 L 428,260            M 430,220 L 415,228 M 395,185 L 392,202 M 345,190 L 355,205 M 325,230 L 340,240            M 322,280 L 340,275 M 345,310 L 358,298 M 385,325 L 382,305 M 412,285 L 398,280" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.7" />
+
+  
+  <polygon points="385,255 400,250 415,255 422,270 415,285 400,290 385,285 378,270" fill="#000000" stroke="#ffffff" stroke-width="2" />
+  
+  
+  <polygon points="380,250 400,243 420,250 429,270 420,290 400,297 380,290 371,270" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="2,2" />
+
+  
+  <circle cx="400" cy="270" r="7" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <line x1="395" y1="270" x2="405" y2="270" stroke="#ffffff" stroke-width="0.8" />
+  <line x1="400" y1="265" x2="400" y2="275" stroke="#ffffff" stroke-width="0.8" />
+  <line x1="396.5" y1="266.5" x2="403.5" y2="273.5" stroke="#ffffff" stroke-width="0.6" />
+  <line x1="396.5" y1="273.5" x2="403.5" y2="266.5" stroke="#ffffff" stroke-width="0.6" />
+
+  
+  <g stroke="#ffffff" stroke-width="1.2">
+    
+    <line x1="400" y1="64" x2="400" y2="76" />
+    <line x1="392" y1="67" x2="395" y2="78" />
+    <line x1="408" y1="67" x2="405" y2="78" />
+    
+    <line x1="540" y1="95" x2="532" y2="105" />
+    <line x1="550" y1="102" x2="540" y2="110" />
+    
+    <line x1="630" y1="225" x2="618" y2="225" />
+    <line x1="626" y1="216" x2="616" y2="220" />
+    <line x1="626" y1="234" x2="616" y2="230" />
+    
+    <line x1="624" y1="388" x2="614" y2="380" />
+    
+    <line x1="508" y1="485" x2="502" y2="473" />
+    <line x1="346" y1="500" x2="350" y2="488" />
+    
+    <line x1="200" y1="468" x2="208" y2="458" />
+    
+    <line x1="125" y1="333" x2="137" y2="333" />
+    
+    <line x1="140" y1="187" x2="151" y2="194" />
+    <line x1="242" y1="86" x2="247" y2="98" />
+  </g>
+
+  
+  <g stroke="#ffffff">
+    <line x1="60" y1="275" x2="740" y2="275" stroke-width="1" stroke-dasharray="14,3,3,3" stroke-opacity="0.85" />
+    
+    <line x1="60" y1="275" x2="60" y2="245" stroke-width="2" />
+    <path d="M 56 245 L 60 235 L 64 245 Z" fill="#ffffff" />
+    <text x="70" y="250" font-family="monospace" font-size="14" font-weight="bold" fill="#ffffff">A</text>
+    
+    <line x1="740" y1="275" x2="740" y2="245" stroke-width="2" />
+    <path d="M 736 245 L 740 235 L 744 245 Z" fill="#ffffff" />
+    <text x="720" y="250" font-family="monospace" font-size="14" font-weight="bold" fill="#ffffff">A</text>
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.8">
+    
+    <line x1="400" y1="40" x2="625" y2="40" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <line x1="400" y1="35" x2="400" y2="45" />
+    <line x1="625" y1="35" x2="625" y2="215" stroke-dasharray="2,2" stroke-opacity="0.4" />
+    <text x="490" y="35" font-family="monospace" font-size="9" fill="#ffffff" text-anchor="middle">R 225.0 M</text>
+    
+    
+    <line x1="385" y1="305" x2="415" y2="305" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <line x1="385" y1="288" x2="385" y2="312" />
+    <line x1="415" y1="288" x2="415" y2="312" />
+    <text x="400" y="318" font-family="monospace" font-size="8" fill="#ffffff" text-anchor="middle">Ø 30.0 M</text>
+  </g>
+
+
+  
+  
+  
+  
+
+  
+  <polygon points="60,660 740,660 740,755 60,755" fill="url(#hatch-subsoil)" stroke="none" />
+  
+  
+  <path d="M 60,675 Q 200,670 340,680 T 580,672 T 740,678" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="6,4" />
+  <path d="M 60,710 Q 180,718 360,705 T 620,715 T 740,708" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="8,3" />
+
+  
+  
+  <path d="M 60,660 L 110,660 L 140,695 L 180,695 L 195,640" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <path d="M 605,640 L 620,695 L 660,695 L 690,660 L 740,660" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  <line x1="400" y1="535" x2="400" y2="760" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,3,3,3" stroke-opacity="0.6" />
+
+  
+  
+  
+  <polygon points="185,645 195,640 220,630 225,580 200,580 185,645" fill="url(#hatch-dense)" stroke="#ffffff" stroke-width="1.5" />
+  
+  <polyline points="200,580 200,568 210,568 210,580 225,580 225,565 220,565" fill="none" stroke="#ffffff" stroke-width="1" />
+
+  
+  <polygon points="265,650 275,635 300,625 305,570 285,570 270,650" fill="url(#hatch-dense)" stroke="#ffffff" stroke-width="1.5" />
+  <polyline points="285,570 285,560 295,560 295,570 305,570" fill="none" stroke="#ffffff" stroke-width="1" />
+
+  
+  <polygon points="335,660 345,630 365,620 370,560 350,560 335,660" fill="url(#hatch-dense)" stroke="#ffffff" stroke-width="1.5" />
+
+  
+  
+  
+  <path d="M 370,740 L 370,610 L 382,570 L 418,570 L 430,610 L 430,740 Z" fill="url(#hatch-dense)" stroke="#ffffff" stroke-width="1.5" />
+  
+  
+  <path d="M 385,735             L 385,645             C 385,615 415,615 415,645             L 415,735 Z" fill="#000000" stroke="#ffffff" stroke-width="1.5" />
+
+  
+  <line x1="385" y1="735" x2="415" y2="735" stroke="#ffffff" stroke-width="1.5" />
+  <rect x="395" y="735" width="10" height="15" fill="#000000" stroke="#ffffff" stroke-width="1" />
+  <line x1="393" y1="735" x2="407" y2="735" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="2,1" />
+
+  
+  <line x1="395" y1="622" x2="405" y2="622" stroke="#ffffff" stroke-width="2" />
+  
+  <line x1="395" y1="622" x2="395" y2="570" stroke="#ffffff" stroke-width="1" stroke-dasharray="3,2" />
+  <line x1="405" y1="622" x2="405" y2="570" stroke="#ffffff" stroke-width="1" stroke-dasharray="3,2" />
+  
+  <line x1="400" y1="570" x2="400" y2="622" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="1,2" />
+
+  
+  <polygon points="430,610 445,620 465,630 460,660 435,740" fill="url(#hatch-dense)" stroke="#ffffff" stroke-width="1.5" />
+
+  
+  <polygon points="495,650 500,570 520,570 525,625 535,650" fill="url(#hatch-dense)" stroke="#ffffff" stroke-width="1.5" />
+  <polyline points="500,570 500,560 510,560 510,570" fill="none" stroke="#ffffff" stroke-width="1" />
+
+  
+  <polygon points="575,645 580,580 600,580 605,630 615,645" fill="url(#hatch-dense)" stroke="#ffffff" stroke-width="1.5" />
+  <polyline points="580,580 580,565 595,565 595,580 600,580" fill="none" stroke="#ffffff" stroke-width="1" />
+
+  
+  <g stroke="#ffffff" stroke-width="1">
+    <line x1="225" y1="630" x2="265" y2="650" />
+    <line x1="305" y1="625" x2="335" y2="660" />
+    <line x1="465" y1="630" x2="495" y2="650" />
+    <line x1="535" y1="625" x2="575" y2="645" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.6">
+    
+    <line x1="70" y1="565" x2="160" y2="565" stroke-dasharray="4,2" stroke-opacity="0.5" />
+    <path d="M 160,565 L 168,560 L 176,565 L 168,570 Z" fill="none" stroke="#ffffff" stroke-width="0.8" />
+    <line x1="168" y1="560" x2="168" y2="570" stroke="#ffffff" stroke-width="0.8" />
+    <text x="125" y="558" font-family="monospace" font-size="8" fill="#ffffff">+18.00</text>
+
+    
+    <line x1="70" y1="660" x2="105" y2="660" stroke-opacity="0.5" />
+    <path d="M 105,660 L 112,655 L 119,660 L 112,665 Z" fill="none" stroke="#ffffff" stroke-width="0.8" />
+    <line x1="112" y1="655" x2="112" y2="665" stroke="#ffffff" stroke-width="0.8" />
+    <text x="75" y="653" font-family="monospace" font-size="8" fill="#ffffff">±0.00</text>
+
+    
+    <line x1="310" y1="735" x2="380" y2="735" stroke-dasharray="4,2" stroke-opacity="0.5" />
+    <path d="M 340,735 L 347,730 L 354,735 L 347,740 Z" fill="none" stroke="#ffffff" stroke-width="0.8" />
+    <line x1="347" y1="730" x2="347" y2="740" stroke="#ffffff" stroke-width="0.8" />
+    <text x="312" y="730" font-family="monospace" font-size="8" fill="#ffffff">-15.50</text>
+
+    
+    <line x1="720" y1="565" x2="720" y2="735" marker-start="url(#dim-tick)" marker-end="url(#dim-tick)" />
+    <line x1="710" y1="565" x2="725" y2="565" />
+    <line x1="710" y1="735" x2="725" y2="735" />
+    <text x="728" y="655" font-family="monospace" font-size="8" fill="#ffffff" transform="rotate(90 728 655)" text-anchor="middle">ΔH 33.50 M</text>
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.6">
+    <rect x="520" y="700" width="240" height="60" fill="none" stroke-opacity="0.6" />
+    <line x1="520" y1="720" x2="760" y2="720" stroke-opacity="0.6" />
+    <line x1="520" y1="740" x2="760" y2="740" stroke-opacity="0.6" />
+    <line x1="640" y1="720" x2="640" y2="760" stroke-opacity="0.6" />
+    
+    <text x="526" y="714" font-family="monospace" font-size="8" fill="#ffffff" stroke="none">PROJECT: CARCER SPIRALIS</text>
+    <text x="526" y="733" font-family="monospace" font-size="7" fill="#ffffff" stroke="none">SCALE: 1:1000</text>
+    <text x="646" y="733" font-family="monospace" font-size="7" fill="#ffffff" stroke="none">SYSTEM: CITADEL</text>
+    <text x="526" y="753" font-family="monospace" font-size="7" fill="#ffffff" stroke="none">DWG NO: SEC-01-A</text>
+    <text x="646" y="753" font-family="monospace" font-size="7" fill="#ffffff" stroke="none">TYPE: ARCHIVAL PLAN</text>
+  </g>
+
+</svg>
