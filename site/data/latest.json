@@ -1,23 +1,18 @@
 {
-  "id": "2026-12-24-1145",
+  "id": "2026-12-24-2345",
   "date": "2026-12-24",
-  "slot": "1145",
-  "text": "It was hard to deal with people when a tiny part of you saw them as a temporary collection of atoms that would not be around in another few decades.",
-  "author": "Terry Pratchett",
-  "work": "Discworld",
-  "origin": "https://en.wikiquote.org/wiki/Discworld",
-  "sentiment": "Piques interest",
-  "visual_brief": "An abstract precision instrument evoking: piques interest, as an engineering drawing",
-  "alt": "Technical line drawing of a precision instrument",
-  "image": "data/images/2026-12-24-1145.svg",
+  "slot": "2345",
+  "text": "I urge you to please notice when you are happy, and exclaim or murmur or think at some point, \"If this isn't nice, I don't know what is.\"",
+  "author": "Kurt Vonnegut",
+  "work": "A Man Without a Country",
+  "origin": "baked",
+  "sentiment": "Tender",
+  "visual_brief": "An industrial design sketch in confident white perspective linework showing a thick-walled ceramic mug, cut in half by an orthographic section view to reveal the warmth within. Faint dotted vectors drift upward to indicate rising vapor, accompanied by ergonomic dimension lines marking where cupped hands would hold it.",
+  "alt": "Industrial design cross-section sketch of a steaming ceramic mug with dimensions",
+  "image": "data/images/2026-12-24-2345.svg",
   "image_method": "llm",
   "errors": {
-    "curator": [
-      "LLM request failed: TimeoutError after 240s: The read operation timed out",
-      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
     "image": [
-      "LLM request failed: TimeoutError after 240s: The read operation timed out",
       "LLM request failed: TimeoutError after 240s: The read operation timed out"
     ]
   }

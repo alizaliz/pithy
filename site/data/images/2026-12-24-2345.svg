@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 7 5 L 1 8 Z" fill="#ffffff" stroke="none" />
+    </marker>
+    <marker id="dim-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 2 L 8 5 L 0 8 Z" fill="#ffffff" stroke="none" />
+    </marker>
+    <marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4">
+      <circle cx="5" cy="5" r="3" fill="#ffffff" />
+    </marker>
+  </defs>
+
+  
+  <rect width="800" height="800" fill="#000000" />
+
+  
+  <g stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.75" fill="none">
+    
+    <line x1="400" y1="80" x2="400" y2="720" stroke-dasharray="14,6,3,6" stroke-opacity="0.4" />
+    <line x1="200" y1="200" x2="600" y2="200" stroke-dasharray="4,4" />
+    <line x1="140" y1="260" x2="660" y2="260" />
+    <line x1="140" y1="580" x2="660" y2="580" />
+    <line x1="180" y1="620" x2="620" y2="620" stroke-dasharray="4,4" />
+
+    
+    <line x1="210" y1="230" x2="210" y2="650" />
+    <line x1="590" y1="230" x2="590" y2="650" />
+    <line x1="170" y1="240" x2="400" y2="200" />
+    <line x1="630" y1="240" x2="400" y2="200" />
+
+    
+    <line x1="400" y1="180" x2="400" y2="220" stroke-width="2" stroke-opacity="0.8" />
+    <line x1="400" y1="640" x2="400" y2="680" stroke-width="2" stroke-opacity="0.8" />
+  </g>
+
+  
+  
+  <g stroke="#ffffff" stroke-width="0.85" stroke-opacity="0.65" fill="none">
+    
+    <line x1="535" y1="260" x2="555" y2="240" />
+    <line x1="538" y1="267" x2="565" y2="240" />
+    <line x1="540" y1="275" x2="575" y2="240" />
+
+    
+    <line x1="538" y1="287" x2="583" y2="242" />
+    <line x1="536" y1="299" x2="587" y2="248" />
+    <line x1="534" y1="311" x2="590" y2="255" />
+    <line x1="531" y1="324" x2="592" y2="263" />
+    <line x1="528" y1="337" x2="592" y2="273" />
+    <line x1="525" y1="350" x2="592" y2="283" />
+    <line x1="523" y1="362" x2="590" y2="295" />
+    <line x1="520" y1="375" x2="588" y2="307" />
+    <line x1="518" y1="387" x2="586" y2="319" />
+    <line x1="515" y1="400" x2="583" y2="332" />
+    <line x1="513" y1="412" x2="580" y2="345" />
+    <line x1="510" y1="425" x2="576" y2="359" />
+    <line x1="507" y1="438" x2="573" y2="372" />
+    <line x1="505" y1="450" x2="569" y2="386" />
+    <line x1="502" y1="463" x2="565" y2="400" />
+    <line x1="500" y1="475" x2="561" y2="414" />
+    <line x1="497" y1="488" x2="557" y2="428" />
+    <line x1="494" y1="501" x2="553" y2="442" />
+    <line x1="492" y1="513" x2="549" y2="456" />
+    <line x1="489" y1="526" x2="545" y2="470" />
+    <line x1="486" y1="539" x2="541" y2="484" />
+    <line x1="484" y1="551" x2="538" y2="497" />
+
+    
+    <line x1="475" y1="570" x2="534" y2="511" />
+    <line x1="460" y1="575" x2="530" y2="525" />
+    <line x1="445" y1="575" x2="526" y2="539" />
+    <line x1="430" y1="575" x2="523" y2="552" />
+    <line x1="415" y1="575" x2="519" y2="566" />
+    <line x1="400" y1="575" x2="490" y2="585" />
+    <line x1="400" y1="590" x2="460" y2="610" />
+    <line x1="400" y1="605" x2="435" y2="610" />
+  </g>
+
+  
+  <g stroke="#ffffff" fill="none">
+    
+    <path d="M 235,320 C 270,335 340,345 400,345" stroke-width="0.6" stroke-dasharray="3,3" stroke-opacity="0.35" />
+    <path d="M 245,420 C 280,435 350,445 400,445" stroke-width="0.6" stroke-dasharray="3,3" stroke-opacity="0.35" />
+    <path d="M 265,510 C 295,520 355,530 400,530" stroke-width="0.6" stroke-dasharray="3,3" stroke-opacity="0.35" />
+
+    
+    <path d="M 228,260               C 224,310 236,410 250,490               C 260,550 274,580 286,598               C 292,607 300,610 310,610               L 400,610" stroke-width="2.2" stroke-linecap="round" />
+
+    
+    <path d="M 400,225 C 300,225 228,241 228,260" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 400,229 C 310,229 244,244 244,260" stroke-width="1.0" stroke-opacity="0.6" />
+
+    
+    <path d="M 310,610 C 340,616 370,618 400,618" stroke-width="1.5" />
+    <path d="M 286,598 C 320,605 360,608 400,608" stroke-width="0.75" stroke-opacity="0.5" />
+
+    
+    
+    <path d="M 232,305               C 145,305 110,360 110,430               C 110,500 155,545 258,540" stroke-width="2.2" stroke-linecap="round" />
+    
+    <path d="M 234,335               C 170,335 146,375 146,430               C 146,480 180,510 252,508" stroke-width="1.8" stroke-linecap="round" />
+    
+    <path d="M 110,430 C 120,430 135,430 146,430" stroke-width="0.7" stroke-dasharray="2,2" stroke-opacity="0.6" />
+    <ellipse cx="128" cy="430" rx="18" ry="8" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-10 128 430)" />
+  </g>
+
+  
+  <g stroke="#ffffff" fill="none">
+    
+    <path d="M 400,225 L 572,225               C 585,225 592,235 592,248               C 592,258 584,265 572,265              L 538,265              C 538,270 538,280 535,310              C 525,410 500,530 480,565              C 475,575 465,575 440,575              L 400,575" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+
+    
+    <path d="M 572,265               C 586,310 584,410 568,490               C 556,550 542,585 530,600               C 522,608 512,610 495,610               L 400,610" stroke-width="2.2" stroke-linecap="round" />
+
+    
+    <path d="M 495,610 L 490,595 L 440,595 L 435,610" stroke-width="1.2" stroke-opacity="0.8" />
+    <line x1="400" y1="595" x2="440" y2="595" stroke-width="0.8" stroke-dasharray="3,3" />
+
+    
+    <path d="M 400,265               C 470,265 525,275 538,290               C 545,350 520,490 480,565" stroke-width="1.0" stroke-opacity="0.5" />
+
+    
+    
+    <path d="M 252,360 C 252,340 330,330 400,330 C 470,330 528,340 528,360" stroke-width="1.5" />
+    <path d="M 252,360 C 252,375 330,385 400,385 C 470,385 528,375 528,360" stroke-width="1.5" stroke-dasharray="4,2" />
+    
+    <path d="M 400,330 L 400,575" stroke-width="1.2" stroke-dasharray="6,3" stroke-opacity="0.7" />
+    <path d="M 400,385 L 528,360 L 485,565 C 460,570 420,572 400,575 Z" stroke-width="0.8" stroke-dasharray="2,4" stroke-opacity="0.4" />
+
+    
+    <ellipse cx="380" cy="358" rx="70" ry="14" stroke-width="0.6" stroke-opacity="0.4" />
+    <ellipse cx="370" cy="357" rx="35" ry="7" stroke-width="0.5" stroke-opacity="0.3" />
+  </g>
+
+  
+  
+  <g stroke="#ffffff" fill="none">
+    
+    <path d="M 340,330               C 330,280 370,230 350,180               C 335,145 355,115 370,90" stroke-width="1.5" stroke-dasharray="3,5" stroke-opacity="0.75" marker-end="url(#arrow)" />
+
+    
+    <path d="M 390,325               C 410,270 380,220 415,165               C 435,130 420,105 430,80" stroke-width="1.8" stroke-dasharray="4,6" stroke-opacity="0.9" marker-end="url(#arrow)" />
+
+    
+    <path d="M 450,335               C 480,285 460,240 485,190               C 500,160 485,130 505,105" stroke-width="1.0" stroke-dasharray="2,5" stroke-opacity="0.5" marker-end="url(#arrow)" />
+
+    
+    <path d="M 290,345               C 275,300 315,255 295,210               C 285,185 300,160 310,135" stroke-width="0.8" stroke-dasharray="2,4" stroke-opacity="0.4" marker-end="url(#arrow)" />
+
+    
+    <path d="M 550,320 C 565,340 565,370 545,395" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.5" />
+    <path d="M 558,310 C 578,335 578,380 552,410" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.3" />
+    <path d="M 440,585 C 460,595 475,592 485,585" stroke-width="0.7" stroke-dasharray="2,2" stroke-opacity="0.4" />
+  </g>
+
+  
+  <g stroke="#ffffff" fill="none">
+    
+    
+    <path d="M 640,340               C 615,350 595,375 585,410               C 575,445 580,480 600,520               C 615,550 635,570 650,580" stroke-width="1.2" stroke-dasharray="6,4" stroke-opacity="0.45" />
+
+    
+    <path d="M 625,365 C 605,425 605,475 628,535" stroke-width="1.0" stroke-opacity="0.8" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)" />
+
+    <line x1="586" y1="365" x2="655" y2="365" stroke-width="0.6" stroke-opacity="0.4" />
+    <line x1="565" y1="535" x2="655" y2="535" stroke-width="0.6" stroke-opacity="0.4" />
+
+    
+    <line x1="645" y1="420" x2="595" y2="425" stroke-width="1.0" stroke-opacity="0.7" marker-end="url(#arrow)" />
+    <line x1="645" y1="475" x2="585" y2="470" stroke-width="1.0" stroke-opacity="0.7" marker-end="url(#arrow)" />
+
+    
+    <line x1="535" y1="300" x2="588" y2="300" stroke-width="1.0" stroke-opacity="0.85" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)" />
+    <line x1="535" y1="285" x2="535" y2="310" stroke-width="0.6" stroke-opacity="0.5" />
+    <line x1="588" y1="285" x2="588" y2="310" stroke-width="0.6" stroke-opacity="0.5" />
+
+    
+    <line x1="430" y1="575" x2="430" y2="610" stroke-width="0.9" stroke-opacity="0.85" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)" />
+
+    
+    <circle cx="160" cy="335" r="9" stroke-width="1.0" stroke-dasharray="3,2" stroke-opacity="0.7" />
+    <line x1="160" y1="315" x2="160" y2="290" stroke-width="0.8" stroke-opacity="0.6" marker-end="url(#dim-arrow)" />
+  </g>
+
+  
+  <g font-family="monospace" font-size="13" fill="#ffffff" font-weight="bold" letter-spacing="1.5">
+    
+    <text x="415" y="205" fill-opacity="0.9">SEC A-A</text>
+
+    
+    <text x="645" y="455" fill-opacity="0.85">GRIP ZONE</text>
+
+    
+    <text x="545" y="645" font-size="12" fill-opacity="0.75">WALL 14mm</text>
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="1.5" fill="none">
+    
+    <circle cx="400" cy="165" r="12" stroke-width="1.2" />
+    <text x="395" y="170" font-family="monospace" font-size="13" fill="#ffffff" font-weight="bold">A</text>
+    <line x1="400" y1="177" x2="400" y2="195" stroke-width="1.5" marker-end="url(#arrow)" />
+
+    
+    <circle cx="400" cy="700" r="12" stroke-width="1.2" />
+    <text x="395" y="705" font-family="monospace" font-size="13" fill="#ffffff" font-weight="bold">A</text>
+    <line x1="400" y1="688" x2="400" y2="670" stroke-width="1.5" marker-end="url(#arrow)" />
+  </g>
+</svg>
