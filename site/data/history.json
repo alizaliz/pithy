@@ -1174,5 +1174,12 @@
   "hash": "3d735f520e31",
   "sentiment": "Tender",
   "source": "baked"
+ },
+ {
+  "id": "2026-12-25-1145",
+  "date": "2026-12-25",
+  "hash": "65dec583e07a",
+  "sentiment": "Wonder",
+  "source": "Spirited Away"
  }
 ]

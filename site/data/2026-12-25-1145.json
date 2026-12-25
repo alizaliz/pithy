@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-25-1145",
+  "date": "2026-12-25",
+  "slot": "1145",
+  "text": "I'm see-through!",
+  "author": "Chihiro",
+  "work": "Spirited Away",
+  "origin": "https://en.wikiquote.org/wiki/Spirited_Away",
+  "sentiment": "Wonder",
+  "visual_brief": "An engineering diagram of light transmission through layered optical media, showing incident rays refracting cleanly and passing completely through a transparent prism without casting a shadow. Rendered in precise orthographic linework with dotted normal lines and fine angular measurement arcs.",
+  "alt": "Engineering line diagram of light rays refracting through a transparent prism",
+  "image": "data/images/2026-12-25-1145.svg",
+  "image_method": "llm",
+  "errors": {
+    "image": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
+}
