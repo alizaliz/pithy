@@ -1,17 +1,21 @@
 {
-  "id": "2026-12-25-2345",
-  "date": "2026-12-25",
-  "slot": "2345",
-  "text": "Lay hold of today’s task, and you will not need to depend so much upon tomorrow’s. While we are postponing, life speeds by.",
-  "author": "Seneca",
-  "work": "Moral Letters to Lucilius",
+  "id": "2026-12-26-1145",
+  "date": "2026-12-26",
+  "slot": "1145",
+  "text": "I have measured out my life with coffee spoons.",
+  "author": "T. S. Eliot",
+  "work": "The Love Song of J. Alfred Prufrock",
   "origin": "baked",
-  "sentiment": "Motivational",
-  "visual_brief": "Industrial design sketch of a heavy mechanical ratchet and pawl arrested mid-cycle, with bold directional arrows indicating forward rotary drive and a spring-loaded tooth locking firmly into the gear. Linework shows construction axes, ghosted travel lines for the next engagement, and mechanical dimension markers.",
-  "alt": "Technical sketch of a heavy ratchet mechanism locked under forward tension.",
-  "image": "data/images/2026-12-25-2345.svg",
+  "sentiment": "Melancholic",
+  "visual_brief": "An abstract precision instrument evoking: melancholic, as an engineering drawing",
+  "alt": "Technical line drawing of a precision instrument",
+  "image": "data/images/2026-12-26-1145.svg",
   "image_method": "llm",
   "errors": {
+    "curator": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ],
     "image": [
       "LLM request failed: TimeoutError after 240s: The read operation timed out"
     ]
