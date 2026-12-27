@@ -1,22 +1,19 @@
 {
-  "id": "2026-12-26-2345",
-  "date": "2026-12-26",
-  "slot": "2345",
-  "text": "My expectations were reduced to zero when I was 21. Everything since then has been a bonus.",
-  "author": "Stephen Hawking",
+  "id": "2026-12-27-1145",
+  "date": "2026-12-27",
+  "slot": "1145",
+  "text": "The only absolute knowledge attainable by man is that life is meaningless.",
+  "author": "Leo Tolstoy",
   "work": null,
-  "origin": "https://en.wikiquote.org/wiki/Stephen_Hawking",
-  "sentiment": "Wry",
-  "visual_brief": "An abstract precision instrument evoking: wry, as an engineering drawing",
+  "origin": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
+  "sentiment": "Political",
+  "visual_brief": "An abstract precision instrument evoking: political, as an engineering drawing",
   "alt": "Technical line drawing of a precision instrument",
-  "image": "data/images/2026-12-26-2345.svg",
+  "image": "data/images/2026-12-27-1145.svg",
   "image_method": "llm",
   "errors": {
     "curator": [
       "LLM request failed: TimeoutError after 240s: The read operation timed out",
-      "LLM request failed: TimeoutError after 240s: The read operation timed out"
-    ],
-    "image": [
       "LLM request failed: TimeoutError after 240s: The read operation timed out"
     ]
   }
