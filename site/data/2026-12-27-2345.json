@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-27-2345",
+  "date": "2026-12-27",
+  "slot": "2345",
+  "text": "No, no, you are not thinking, you are just being logical.",
+  "author": "Niels Bohr",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Niels_Bohr",
+  "sentiment": "Piques interest",
+  "visual_brief": "An orthographic engineering schematic of three identical spur gears meshed in a closed triangular loop, an arrangement where the teeth deadlock and prevent any movement. Pitch circle centerlines, teeth profiles, and conflicting circular motion arrows indicate the mechanical impossibility of turning, rendered in crisp white technical linework on black.",
+  "alt": "Engineering schematic of three interlocked gears deadlocked in a triangle",
+  "image": "data/images/2026-12-27-2345.svg",
+  "image_method": "llm"
+}
