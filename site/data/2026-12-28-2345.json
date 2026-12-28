@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-28-2345",
+  "date": "2026-12-28",
+  "slot": "2345",
+  "text": "Science, like art, is not a copy of nature but a re-creation of her.",
+  "author": "Jacob Bronowski",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Jacob_Bronowski",
+  "sentiment": "Wonder",
+  "visual_brief": "An engineering schematic of an intricate mechanical armillary sphere, drawn in crisp white lines on a solid black field. Concentric coordinate rings and geared armatures encircle a central sphere, with dashed orbital trajectories and curved motion arrows indicating celestial rotation in precise orthographic projection.",
+  "alt": "Engineering schematic of an armillary sphere with concentric rings and orbital paths",
+  "image": "data/images/2026-12-28-2345.svg",
+  "image_method": "llm"
+}
