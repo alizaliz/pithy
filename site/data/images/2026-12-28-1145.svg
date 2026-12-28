@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <marker id="arrow" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 4.5 3 L 0 4.5 Z" fill="#ffffff" />
+    </marker>
+    <marker id="arrow-rev" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 4.5 1.5 L 0 3 L 4.5 4.5 Z" fill="#ffffff" />
+    </marker>
+  </defs>
+
+  
+  <rect width="800" height="800" fill="#000000" />
+
+  
+  <rect x="40" y="40" width="720" height="720" fill="none" stroke="#ffffff" stroke-width="0.75" stroke-opacity="0.5" />
+  <rect x="46" y="46" width="708" height="708" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.2" />
+
+  
+  <path d="M 32 40 H 48 M 40 32 V 48 M 752 40 H 768 M 760 32 V 48 M 32 760 H 48 M 40 752 V 768 M 752 760 H 768 M 760 752 V 768" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+
+  
+  <line x1="400" y1="65" x2="400" y2="735" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="28,4,4,4" stroke-opacity="0.45" />
+
+  
+  
+  <line x1="260" y1="100" x2="260" y2="700" stroke="#ffffff" stroke-width="1.8" />
+  <line x1="540" y1="100" x2="540" y2="700" stroke="#ffffff" stroke-width="1.8" />
+
+  
+  <path d="M 260 100 A 140 24 0 0 1 540 100" fill="none" stroke="#ffffff" stroke-width="1.8" />
+  <path d="M 260 100 A 140 24 0 0 0 540 100" fill="none" stroke="#ffffff" stroke-width="1.0" stroke-dasharray="4,4" stroke-opacity="0.6" />
+
+  
+  <path d="M 260 700 A 140 24 0 0 0 540 700" fill="none" stroke="#ffffff" stroke-width="1.8" />
+  <path d="M 260 700 A 140 24 0 0 1 540 700" fill="none" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="3,3" stroke-opacity="0.3" />
+
+  
+  <line x1="260" y1="80" x2="260" y2="100" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" />
+  <line x1="540" y1="80" x2="540" y2="100" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" />
+  <line x1="260" y1="700" x2="260" y2="720" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" />
+  <line x1="540" y1="700" x2="540" y2="720" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.3" />
+
+  
+  
+  <path d="M 260 156 C 310 152, 350 164, 400 158 C 450 152, 490 161, 540 154" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  <path d="M 260 228 C 300 236, 350 220, 410 231 C 470 240, 500 226, 540 229" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  <path d="M 260 308 C 320 318, 380 298, 440 312 C 480 320, 510 306, 540 314" fill="none" stroke="#ffffff" stroke-width="1.3" />
+
+  
+  <path d="M 260 422 C 320 412, 380 432, 440 420 C 490 412, 515 425, 540 418" fill="none" stroke="#ffffff" stroke-width="1.4" />
+
+  
+  <path d="M 260 496 L 272 494 L 278 498 L 286 492 L 294 499 L 302 491 L 312 501 L 322 493 L 332 499 L 340 490 L 352 502 L 364 493 L 376 498 L 388 491 L 400 503 L 412 494 L 424 500 L 434 492 L 446 502 L 458 493 L 470 499 L 480 492 L 492 503 L 504 495 L 516 500 L 526 492 L 540 497" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  <path d="M 260 572 C 310 564, 370 580, 430 569 C 480 560, 510 574, 540 566" fill="none" stroke="#ffffff" stroke-width="1.3" />
+
+  
+  <path d="M 260 642 C 305 648, 365 632, 425 645 C 475 653, 510 638, 540 640" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  
+  <g stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.45" fill="none">
+    <path d="M 260 110 C 320 107, 390 115, 470 110 C 500 108, 520 112, 540 109" />
+    <path d="M 260 118 C 300 115, 370 123, 440 119 C 490 115, 520 121, 540 117" />
+    <path d="M 260 126 C 330 122, 380 131, 460 127 C 495 124, 525 128, 540 125" />
+    <path d="M 260 134 C 310 130, 360 139, 430 135 C 480 132, 515 137, 540 133" />
+    <path d="M 260 142 C 320 138, 385 147, 455 143 C 495 140, 520 144, 540 141" />
+    <path d="M 260 149 C 295 146, 365 154, 440 150 C 485 147, 515 152, 540 148" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.55" stroke-opacity="0.5" fill="none">
+    <path d="M 260 168 C 290 178, 335 205, 360 224" />
+    <path d="M 275 162 C 310 176, 360 210, 385 225" />
+    <path d="M 298 160 C 335 175, 385 210, 415 228" />
+    <path d="M 322 158 C 360 174, 415 212, 445 231" />
+    <path d="M 350 158 C 390 175, 445 215, 475 233" />
+    <path d="M 380 158 C 420 176, 475 218, 505 232" />
+    <path d="M 412 157 C 452 178, 505 218, 532 231" />
+    <path d="M 450 156 C 485 178, 525 212, 540 223" />
+    <path d="M 490 155 C 515 174, 535 198, 540 205" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" fill="none">
+    <path d="M 260 240 C 300 243, 330 238, 370 242 M 390 241 C 430 245, 480 239, 540 243" />
+    <path d="M 280 248 C 320 252, 350 246, 390 250 M 420 249 C 460 253, 500 247, 530 250" />
+    <path d="M 260 256 C 290 260, 340 253, 380 257 M 400 258 C 450 262, 490 255, 540 259" />
+    <path d="M 270 265 C 310 269, 360 262, 410 266 M 435 266 C 475 270, 510 264, 540 268" />
+    <path d="M 260 274 C 300 278, 345 271, 395 276 M 415 275 C 465 279, 505 273, 535 276" />
+    <path d="M 285 283 C 325 287, 375 280, 425 285 M 445 284 C 485 288, 515 282, 540 285" />
+    <path d="M 260 292 C 305 296, 355 289, 405 294 M 430 293 C 470 297, 510 291, 540 295" />
+    <path d="M 275 301 C 315 305, 370 298, 420 303 M 450 302 C 490 306, 520 300, 540 304" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.35" fill="none">
+    <path d="M 260 326 C 320 322, 380 332, 450 325 C 490 322, 520 327, 540 324" />
+    <path d="M 260 342 C 310 338, 360 348, 430 341 C 480 337, 515 343, 540 339" />
+    <path d="M 260 358 C 330 352, 390 363, 460 356 C 495 352, 525 358, 540 354" />
+    <path d="M 260 374 C 315 369, 370 379, 440 372 C 485 368, 515 373, 540 370" />
+    <path d="M 260 390 C 325 385, 385 395, 455 388 C 495 384, 520 389, 540 386" />
+    <path d="M 260 406 C 310 401, 365 411, 435 404 C 480 400, 515 406, 540 402" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.55" fill="none">
+    <line x1="260" y1="486" x2="540" y2="488" stroke-dasharray="1.5,2.5" />
+    <line x1="260" y1="480" x2="540" y2="481" stroke-dasharray="2,3" />
+    <line x1="260" y1="473" x2="540" y2="474" stroke-dasharray="3,4" />
+    <line x1="260" y1="465" x2="540" y2="466" stroke-dasharray="4,5" />
+    <line x1="260" y1="456" x2="540" y2="456" stroke-dasharray="5,7" />
+    <line x1="260" y1="445" x2="540" y2="444" stroke-dasharray="6,9" />
+    <line x1="260" y1="433" x2="540" y2="431" stroke-dasharray="8,12" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.35" fill="none">
+    <line x1="270" y1="508" x2="310" y2="528" />
+    <line x1="330" y1="506" x2="370" y2="526" />
+    <line x1="390" y1="507" x2="430" y2="527" />
+    <line x1="450" y1="505" x2="490" y2="525" />
+    <line x1="505" y1="508" x2="538" y2="524" />
+
+    <line x1="290" y1="528" x2="330" y2="548" />
+    <line x1="350" y1="527" x2="390" y2="547" />
+    <line x1="410" y1="526" x2="450" y2="546" />
+    <line x1="470" y1="528" x2="510" y2="548" />
+
+    <line x1="270" y1="548" x2="310" y2="568" />
+    <line x1="330" y1="547" x2="370" y2="567" />
+    <line x1="390" y1="546" x2="430" y2="566" />
+    <line x1="450" y1="548" x2="490" y2="568" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.55" stroke-opacity="0.5" fill="none">
+    <path d="M 260 580 C 310 575, 370 587, 435 580 C 485 574, 515 582, 540 578" />
+    <path d="M 260 587 C 315 582, 375 593, 440 586 C 485 580, 515 588, 540 584" stroke-dasharray="3,3" />
+    <path d="M 260 594 C 310 589, 370 600, 435 593 C 485 587, 515 595, 540 591" />
+    <path d="M 260 601 C 315 596, 375 607, 440 600 C 485 594, 515 602, 540 598" stroke-dasharray="3,3" />
+    <path d="M 260 608 C 310 603, 370 614, 435 607 C 485 601, 515 609, 540 605" />
+    <path d="M 260 615 C 315 610, 375 621, 440 614 C 485 608, 515 616, 540 612" stroke-dasharray="3,3" />
+    <path d="M 260 622 C 310 617, 370 628, 435 621 C 485 615, 515 623, 540 619" />
+    <path d="M 260 629 C 315 624, 375 635, 440 628 C 485 622, 515 630, 540 626" stroke-dasharray="3,3" />
+    <path d="M 260 636 C 310 631, 370 642, 435 635 C 485 629, 515 637, 540 633" />
+  </g>
+
+  
+  <g stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.45" fill="none">
+    <path d="M 260 652 C 300 656, 360 644, 420 654 C 470 660, 510 648, 540 650" />
+    <path d="M 260 662 C 305 666, 365 654, 425 664 C 475 670, 515 658, 540 660" />
+    <path d="M 260 672 C 300 676, 360 664, 420 674 C 470 680, 510 668, 540 670" />
+    <path d="M 260 682 C 305 686, 365 674, 425 684 C 475 690, 515 678, 540 680" />
+    <path d="M 260 692 C 300 696, 360 684, 420 694 C 470 700, 510 688, 540 690" />
+  </g>
+
+  
+  
+  <g stroke="#ffffff" fill="none">
+    <path d="M 335 360               A 1.5 1.5 0 0 1 336.5 358.5              A 3.0 3.0 0 0 1 339.5 361.5              A 5.0 5.0 0 0 1 334.5 366.5              A 7.5 7.5 0 0 1 327.0 359.0              A 10.5 10.5 0 0 1 337.5 348.5              A 14.0 14.0 0 0 1 351.5 362.5              A 18.0 18.0 0 0 1 333.5 380.5" stroke-width="1.0" />
+    
+    <path d="M 336.5 358.5 L 338 355 M 339.5 361.5 L 344 362 M 334.5 366.5 L 333 371 M 327 359 L 321 358 M 337.5 348.5 L 340 343 M 351.5 362.5 L 357 365 M 345 375 L 348 382 M 333.5 380.5 L 329 386" stroke-width="0.6" stroke-opacity="0.8" />
+  </g>
+
+  
+  <g stroke="#ffffff" fill="none">
+    <path d="M 470 385              A 1.5 1.5 0 0 0 468.5 383.5              A 3.0 3.0 0 0 0 465.5 386.5              A 5.0 5.0 0 0 0 470.5 391.5              A 7.5 7.5 0 0 0 478.0 384.0              A 10.5 10.5 0 0 0 467.5 373.5              A 14.0 14.0 0 0 0 453.5 387.5              A 17.5 17.5 0 0 0 471.0 405.0" stroke-width="0.9" />
+    
+    <path d="M 468.5 383.5 L 467 380 M 465.5 386.5 L 461 387 M 470.5 391.5 L 472 396 M 478 384 L 484 383 M 467.5 373.5 L 465 368 M 453.5 387.5 L 448 390 M 462 401 L 459 407 M 471 405 L 475 411" stroke-width="0.55" stroke-opacity="0.8" />
+  </g>
+
+  
+  <g stroke="#ffffff" fill="none">
+    <path d="M 450 195              A 1.0 1.0 0 0 1 451 194              A 2.2 2.2 0 0 1 453.2 196.2              A 4.0 4.0 0 0 1 449.2 200.2              A 6.5 6.5 0 0 1 442.7 193.7              A 9.5 9.5 0 0 1 452.2 184.2              A 13.0 13.0 0 0 1 465.2 197.2" stroke-width="0.8" />
+    
+    <path d="M 451 194 L 452 191 M 453.2 196.2 L 457 197 M 449.2 200.2 L 448 204 M 442.7 193.7 L 438 193 M 452.2 184.2 L 454 180 M 465.2 197.2 L 470 199" stroke-width="0.5" stroke-opacity="0.75" />
+  </g>
+
+  
+  <g stroke="#ffffff" fill="none">
+    <path d="M 320 535              A 1.2 1.2 0 0 1 321.2 533.8              A 2.5 2.5 0 0 1 323.7 536.3              A 4.2 4.2 0 0 1 319.5 540.5              A 6.5 6.5 0 0 1 313.0 534.0              A 9.2 9.2 0 0 1 322.2 524.8              A 12.5 12.5 0 0 1 334.7 537.3              A 16.0 16.0 0 0 1 318.7 553.3" stroke-width="0.9" />
+    
+    <path d="M 321.2 533.8 L 322 531 M 323.7 536.3 L 327 537 M 319.5 540.5 L 318 544 M 313 534 L 308 533 M 322.2 524.8 L 324 520 M 334.7 537.3 L 340 539 M 328 548 L 331 553 M 318.7 553.3 L 315 558" stroke-width="0.5" stroke-opacity="0.8" />
+  </g>
+
+  
+  <g stroke="#ffffff" fill="none">
+    <path d="M 435 675              A 1.0 1.0 0 0 0 434 674              A 2.2 2.2 0 0 0 431.8 676.2              A 3.8 3.8 0 0 0 435.6 680.0              A 5.8 5.8 0 0 0 441.4 674.2              A 8.2 8.2 0 0 0 433.2 666.0              A 11.2 11.2 0 0 0 422.0 677.2              A 14.5 14.5 0 0 0 436.5 691.7" stroke-width="0.85" />
+    
+    <path d="M 434 674 L 433 671 M 431.8 676.2 L 428 677 M 435.6 680 L 437 684 M 441.4 674.2 L 446 673 M 433.2 666 L 431 662 M 422 677.2 L 417 679 M 429 687 L 426 692 M 436.5 691.7 L 440 696" stroke-width="0.5" stroke-opacity="0.8" />
+  </g>
+
+  
+  <path d="M 395 345 A 4 4 0 0 1 399 349 A 6 6 0 0 1 393 355 M 396 346 L 398 344 M 399 349 L 402 350 M 397 353 L 398 356" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.6" />
+
+  
+  <path d="M 480 545 A 3 3 0 0 0 477 548 A 5 5 0 0 0 482 553 M 478 546 L 476 544 M 477 548 L 474 549 M 480 551 L 481 554" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.6" />
+
+  
+  
+  <line x1="220" y1="100" x2="220" y2="700" stroke="#ffffff" stroke-width="1.0" />
+
+  
+  
+  <g stroke="#ffffff" stroke-width="0.8">
+    <line x1="205" y1="100" x2="220" y2="100" />
+    <line x1="210" y1="150" x2="220" y2="150" />
+    <line x1="205" y1="200" x2="220" y2="200" />
+    <line x1="210" y1="250" x2="220" y2="250" />
+    <line x1="205" y1="300" x2="220" y2="300" />
+    <line x1="210" y1="350" x2="220" y2="350" />
+    <line x1="205" y1="400" x2="220" y2="400" />
+    <line x1="210" y1="450" x2="220" y2="450" />
+    <line x1="205" y1="500" x2="220" y2="500" />
+    <line x1="210" y1="550" x2="220" y2="550" />
+    <line x1="205" y1="600" x2="220" y2="600" />
+    <line x1="210" y1="650" x2="220" y2="650" />
+    <line x1="205" y1="700" x2="220" y2="700" />
+  </g>
+
+  
+  <path d="     M 215 110 H 220 M 215 120 H 220 M 215 130 H 220 M 215 140 H 220     M 215 160 H 220 M 215 170 H 220 M 215 180 H 220 M 215 190 H 220     M 215 210 H 220 M 215 220 H 220 M 215 230 H 220 M 215 240 H 220     M 215 260 H 220 M 215 270 H 220 M 215 280 H 220 M 215 290 H 220     M 215 310 H 220 M 215 320 H 220 M 215 330 H 220 M 215 340 H 220     M 215 360 H 220 M 215 370 H 220 M 215 380 H 220 M 215 390 H 220     M 215 410 H 220 M 215 420 H 220 M 215 430 H 220 M 215 440 H 220     M 215 460 H 220 M 215 470 H 220 M 215 480 H 220 M 215 490 H 220     M 215 510 H 220 M 215 520 H 220 M 215 530 H 220 M 215 540 H 220     M 215 560 H 220 M 215 570 H 220 M 215 580 H 220 M 215 590 H 220     M 215 610 H 220 M 215 620 H 220 M 215 630 H 220 M 215 640 H 220     M 215 660 H 220 M 215 670 H 220 M 215 680 H 220 M 215 690 H 220   " stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.7" fill="none" />
+
+  
+  <line x1="220" y1="100" x2="260" y2="100" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,3" stroke-opacity="0.4" />
+  <line x1="220" y1="200" x2="260" y2="200" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,3" stroke-opacity="0.4" />
+  <line x1="220" y1="300" x2="260" y2="300" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,3" stroke-opacity="0.4" />
+  <line x1="220" y1="400" x2="260" y2="400" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,3" stroke-opacity="0.4" />
+  <line x1="220" y1="500" x2="260" y2="500" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,3" stroke-opacity="0.4" />
+  <line x1="220" y1="600" x2="260" y2="600" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,3" stroke-opacity="0.4" />
+  <line x1="220" y1="700" x2="260" y2="700" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,3" stroke-opacity="0.4" />
+
+  
+  <line x1="540" y1="100" x2="575" y2="100" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+  <line x1="540" y1="156" x2="565" y2="156" stroke="#ffffff" stroke-width="0.6" />
+  <line x1="540" y1="228" x2="565" y2="228" stroke="#ffffff" stroke-width="0.6" />
+  <line x1="540" y1="308" x2="565" y2="308" stroke="#ffffff" stroke-width="0.6" />
+  <line x1="540" y1="420" x2="565" y2="420" stroke="#ffffff" stroke-width="0.6" />
+  <line x1="540" y1="496" x2="565" y2="496" stroke="#ffffff" stroke-width="0.6" />
+  <line x1="540" y1="566" x2="565" y2="566" stroke="#ffffff" stroke-width="0.6" />
+  <line x1="540" y1="640" x2="565" y2="640" stroke="#ffffff" stroke-width="0.6" />
+  <line x1="540" y1="700" x2="575" y2="700" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.4" />
+
+  
+  <path d="M 570 100 V 700 M 565 100 H 575 M 565 700 H 575" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.4" />
+
+  
+  <line x1="260" y1="76" x2="540" y2="76" stroke="#ffffff" stroke-width="0.7" marker-start="url(#arrow-rev)" marker-end="url(#arrow)" />
+  <line x1="260" y1="70" x2="260" y2="86" stroke="#ffffff" stroke-width="0.7" />
+  <line x1="540" y1="70" x2="540" y2="86" stroke="#ffffff" stroke-width="0.7" />
+
+  
+  <line x1="180" y1="100" x2="180" y2="700" stroke="#ffffff" stroke-width="0.7" marker-start="url(#arrow-rev)" marker-end="url(#arrow)" />
+  <line x1="172" y1="100" x2="188" y2="100" stroke="#ffffff" stroke-width="0.7" />
+  <line x1="172" y1="700" x2="188" y2="700" stroke="#ffffff" stroke-width="0.7" />
+
+  
+  <text x="400" y="58" font-family="monospace" font-size="13" fill="#ffffff" text-anchor="middle" letter-spacing="2">SECTION A-A</text>
+  <text x="165" y="405" font-family="monospace" font-size="12" fill="#ffffff" text-anchor="middle" transform="rotate(-90 165 405)" letter-spacing="3">DEPTH 3840 M</text>
+  <text x="590" y="424" font-family="monospace" font-size="12" fill="#ffffff" text-anchor="start" letter-spacing="2">FACIES IV-B</text>
+
+</svg>
