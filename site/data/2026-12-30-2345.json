@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-30-2345",
+  "date": "2026-12-30",
+  "slot": "2345",
+  "text": "A king is history's slave.",
+  "author": "Leo Tolstoy",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/Leo_Tolstoy",
+  "sentiment": "Political",
+  "visual_brief": "An orthographic section drawing of an immense clockwork escapement mechanism, showing massive interlocking spur gears and a heavy pendulum driving a delicate, diminutive crown perched atop a cam follower. Technical construction lines, gear pitch circles, and directional rotation arrows emphasize that the ornamental crown is mechanically bound to the movement of the giant wheels beneath it.",
+  "alt": "Technical cross-section of a massive clockwork gear mechanism driving a tiny crown",
+  "image": "data/images/2026-12-30-2345.svg",
+  "image_method": "llm",
+  "errors": {
+    "image": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
+}

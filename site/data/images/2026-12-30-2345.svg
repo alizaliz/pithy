@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 7 5 L 1 8 Z" fill="#ffffff" stroke="none" />
+    </marker>
+    <marker id="arrow-rev" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 7 2 L 1 5 L 7 8 Z" fill="#ffffff" stroke="none" />
+    </marker>
+  </defs>
+
+  
+  <rect width="800" height="800" fill="#000000" />
+
+  
+  <rect x="25" y="25" width="750" height="750" fill="none" stroke="#ffffff" stroke-width="1.5" />
+  <rect x="31" y="31" width="738" height="738" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" />
+  
+  
+  <path d="M 20 25 L 12 25 M 25 20 L 25 12 M 780 25 L 788 25 M 775 20 L 775 12 M 20 775 L 12 775 M 25 780 L 25 788 M 780 775 L 788 775 M 775 780 L 775 788" stroke="#ffffff" stroke-width="0.75" />
+
+  
+  <path d="M 530 735 L 769 735 M 530 735 L 530 769" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  <text x="542" y="756" font-family="monospace" font-size="13" letter-spacing="1.5" fill="#ffffff">ESCAPEMENT TRAIN</text>
+  <text x="345" y="68" font-family="monospace" font-size="12" letter-spacing="1" fill="#ffffff">CAM FOLLOWER</text>
+  <text x="548" y="245" font-family="monospace" font-size="12" letter-spacing="1" fill="#ffffff">PENDULUM DRIVE</text>
+
+  
+  
+  <line x1="300" y1="45" x2="300" y2="710" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.5" />
+  
+  <line x1="530" y1="190" x2="530" y2="760" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.5" />
+  
+  <line x1="100" y1="520" x2="500" y2="520" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.5" />
+  
+  <line x1="360" y1="365" x2="680" y2="365" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.5" />
+  
+  <line x1="180" y1="280" x2="420" y2="280" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="16,4,3,4" stroke-opacity="0.5" />
+
+  
+  
+  <path d="M 75 140 L 115 140 L 115 710 L 75 710 Z" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <path d="M 75 160 L 95 140 M 75 190 L 115 150 M 75 220 L 115 180 M 75 250 L 115 210 M 75 280 L 115 240 M 75 310 L 115 270 M 75 340 L 115 300 M 75 370 L 115 330 M 75 400 L 115 360 M 75 430 L 115 390 M 75 460 L 115 420 M 75 490 L 115 450 M 75 520 L 115 480 M 75 550 L 115 510 M 75 580 L 115 540 M 75 610 L 115 570 M 75 640 L 115 600 M 75 670 L 115 630 M 75 700 L 115 660 M 85 710 L 115 680" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" />
+
+  
+  <path d="M 60 710 L 740 710 L 740 735 L 60 735 Z" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <path d="M 70 735 L 95 710 M 100 735 L 125 710 M 130 735 L 155 710 M 160 735 L 185 710 M 190 735 L 215 710 M 220 735 L 245 710 M 250 735 L 275 710 M 280 735 L 305 710 M 310 735 L 335 710 M 340 735 L 365 710 M 370 735 L 395 710 M 400 735 L 425 710 M 430 735 L 455 710 M 460 735 L 485 710 M 490 735 L 515 710 M 520 735 L 545 710 M 550 735 L 575 710 M 580 735 L 605 710 M 610 735 L 635 710 M 640 735 L 665 710 M 670 735 L 695 710 M 700 735 L 725 710" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" />
+
+  
+  <path d="M 115 505 L 180 505 L 180 535 L 115 535" fill="none" stroke="#ffffff" stroke-width="1" />
+  <path d="M 115 515 L 125 505 M 115 530 L 140 505 M 125 535 L 155 505 M 140 535 L 170 505 M 155 535 L 180 510 M 170 535 L 180 525" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.4" />
+
+  
+  
+  <circle cx="300" cy="520" r="162" fill="none" stroke="#ffffff" stroke-width="1.8" />
+  
+  <circle cx="300" cy="520" r="150" fill="none" stroke="#ffffff" stroke-width="0.75" stroke-dasharray="8,4,2,4" />
+  
+  <circle cx="300" cy="520" r="138" fill="none" stroke="#ffffff" stroke-width="1" />
+  
+  <circle cx="300" cy="520" r="118" fill="none" stroke="#ffffff" stroke-width="1.4" />
+  
+  <circle cx="300" cy="520" r="42" fill="none" stroke="#ffffff" stroke-width="1.5" />
+  <circle cx="300" cy="520" r="20" fill="none" stroke="#ffffff" stroke-width="1.5" />
+  
+  <path d="M 296 500 L 296 494 L 304 494 L 304 500" fill="none" stroke="#ffffff" stroke-width="1" />
+
+  
+  <path d="M 450 520 L 462 520 M 449 532 L 461 533 M 446 544 L 458 547 M 441 556 L 452 560 M 434 568 L 445 573 M 426 579 L 436 586 M 416 590 L 426 598 M 405 600 L 414 609 M 393 610 L 401 620 M 380 618 L 387 629 M 366 626 L 372 638 M 351 632 L 356 645 M 335 636 L 339 650 M 318 639 L 321 653 M 300 640 L 300 654" stroke="#ffffff" stroke-width="1.2" />
+  
+  <path d="M 436 443 L 444 437 M 443 451 L 452 447 M 428 434 L 435 426 M 420 425 L 425 416 M 411 417 L 414 407" stroke="#ffffff" stroke-width="1.4" />
+
+  
+  <path d="M 270 490 C 250 450, 230 430, 205 440 C 185 450, 200 480, 218 505" fill="none" stroke="#ffffff" stroke-width="1" />
+  <path d="M 330 490 C 350 450, 370 430, 395 440 C 415 450, 400 480, 382 505" fill="none" stroke="#ffffff" stroke-width="1" />
+  <path d="M 330 550 C 350 590, 370 610, 395 600 C 415 590, 400 560, 382 535" fill="none" stroke="#ffffff" stroke-width="1" />
+  <path d="M 270 550 C 250 590, 230 610, 205 600 C 185 590, 200 560, 218 535" fill="none" stroke="#ffffff" stroke-width="1" />
+  
+  <circle cx="230" cy="470" r="12" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  <circle cx="370" cy="470" r="12" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  <circle cx="370" cy="570" r="12" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  <circle cx="230" cy="570" r="12" fill="none" stroke="#ffffff" stroke-width="0.75" />
+
+  
+  <path d="M 230 395 A 140 140 0 0 1 370 395" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+  <text x="306" y="415" font-family="monospace" font-size="10" fill="#ffffff" opacity="0.8">CW</text>
+
+  
+  
+  <circle cx="475" cy="365" r="92" fill="none" stroke="#ffffff" stroke-width="1.5" />
+  
+  <circle cx="475" cy="365" r="80" fill="none" stroke="#ffffff" stroke-width="0.75" stroke-dasharray="8,4,2,4" />
+  <circle cx="475" cy="365" r="68" fill="none" stroke="#ffffff" stroke-width="1" />
+  <circle cx="475" cy="365" r="26" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <circle cx="475" cy="365" r="10" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  <path d="M 475 273 L 485 292 L 468 290 Z M 515 281 L 518 301 L 503 295 Z M 548 303 L 542 322 L 531 311 Z M 565 338 L 551 352 L 545 338 Z M 567 375 L 548 381 L 547 367 Z M 553 411 L 533 408 L 537 395 Z M 527 441 L 510 429 L 519 418 Z M 491 456 L 481 440 L 493 433 Z M 452 454 L 452 434 L 466 434 Z M 421 436 L 431 420 L 442 428 Z M 400 405 L 418 398 L 423 411 Z M 392 368 L 412 371 L 412 385 Z M 401 332 L 418 344 L 413 357 Z M 423 301 L 435 318 L 425 328 Z M 449 281 L 457 301 L 444 307 Z" fill="none" stroke="#ffffff" stroke-width="1" />
+
+  
+  <path d="M 495 425 A 65 65 0 0 1 430 395" fill="none" stroke="#ffffff" stroke-width="1.2" marker-end="url(#arrow)" />
+
+  
+  <circle cx="530" cy="240" r="9" fill="none" stroke="#ffffff" stroke-width="1.5" />
+  <circle cx="530" cy="240" r="3" fill="#ffffff" />
+  
+  <path d="M 524 246 C 500 265, 460 270, 436 295 L 442 312 L 456 304 C 475 285, 510 275, 526 250 Z" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <path d="M 536 246 C 555 270, 565 295, 560 330 L 544 332 L 547 318 C 550 295, 545 275, 534 250 Z" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  
+  
+  <path d="M 490 220 A 45 45 0 0 1 570 220" fill="none" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="3,3" marker-start="url(#arrow-rev)" marker-end="url(#arrow)" />
+
+  
+  
+  <rect x="524" y="215" width="12" height="18" fill="none" stroke="#ffffff" stroke-width="1" />
+  <line x1="527" y1="233" x2="527" y2="245" stroke="#ffffff" stroke-width="0.8" />
+  <line x1="533" y1="233" x2="533" y2="245" stroke="#ffffff" stroke-width="0.8" />
+
+  
+  <line x1="528.5" y1="249" x2="528.5" y2="640" stroke="#ffffff" stroke-width="1.4" />
+  <line x1="531.5" y1="249" x2="531.5" y2="640" stroke="#ffffff" stroke-width="1.4" />
+  
+  
+  <path d="M 470 655 C 470 630, 590 630, 590 655 C 590 680, 470 680, 470 655 Z" fill="none" stroke="#ffffff" stroke-width="1.8" />
+  <path d="M 485 655 C 485 640, 575 640, 575 655 C 575 670, 485 670, 485 655 Z" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  
+  <rect x="526" y="625" width="8" height="60" fill="none" stroke="#ffffff" stroke-width="1" />
+  
+  <path d="M 522 685 L 538 685 L 538 696 L 522 696 Z" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <line x1="522" y1="689" x2="538" y2="689" stroke="#ffffff" stroke-width="0.5" />
+  <line x1="522" y1="692" x2="538" y2="692" stroke="#ffffff" stroke-width="0.5" />
+  <line x1="530" y1="696" x2="530" y2="706" stroke="#ffffff" stroke-width="1" />
+
+  
+  <path d="M 530 240 L 585 635" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="4,4" stroke-opacity="0.4" />
+  <ellipse cx="585" cy="650" rx="30" ry="12" transform="rotate(8 585 650)" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="4,4" stroke-opacity="0.4" />
+  
+  
+  <path d="M 480 702 A 460 460 0 0 0 580 702" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="4,2" marker-start="url(#arrow-rev)" marker-end="url(#arrow)" />
+  <text x="502" y="723" font-family="monospace" font-size="10" fill="#ffffff" opacity="0.7">PERIOD 2.0s</text>
+
+  
+  
+  <circle cx="300" cy="280" r="48" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="6,3" />
+  
+  <path d="M 300 236 C 335 236, 348 260, 342 288 C 336 315, 310 326, 290 324 C 265 320, 252 298, 256 274 C 260 250, 275 236, 300 236 Z" fill="none" stroke="#ffffff" stroke-width="1.8" />
+  <circle cx="300" cy="280" r="14" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <circle cx="300" cy="280" r="4" fill="#ffffff" />
+  
+  <path d="M 270 252 A 36 36 0 0 1 332 255" fill="none" stroke="#ffffff" stroke-width="1" marker-end="url(#arrow)" />
+
+  
+  
+  <circle cx="300" cy="230" r="8" fill="none" stroke="#ffffff" stroke-width="1.4" />
+  <circle cx="300" cy="230" r="2.5" fill="#ffffff" />
+  <path d="M 294 230 L 294 216 L 306 216 L 306 230" fill="none" stroke="#ffffff" stroke-width="1" />
+
+  
+  <line x1="298" y1="216" x2="298" y2="108" stroke="#ffffff" stroke-width="1.5" />
+  <line x1="302" y1="216" x2="302" y2="108" stroke="#ffffff" stroke-width="1.5" />
+
+  
+  
+  <rect x="282" y="190" width="36" height="18" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <line x1="282" y1="190" x2="292" y2="208" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+  <line x1="292" y1="190" x2="298" y2="201" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+  <line x1="302" y1="190" x2="312" y2="208" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+  <line x1="312" y1="190" x2="318" y2="201" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+  <line x1="272" y1="199" x2="282" y2="199" stroke="#ffffff" stroke-width="1" />
+  <line x1="318" y1="199" x2="328" y2="199" stroke="#ffffff" stroke-width="1" />
+
+  
+  <rect x="282" y="132" width="36" height="18" fill="none" stroke="#ffffff" stroke-width="1.2" />
+  <line x1="282" y1="132" x2="292" y2="150" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+  <line x1="292" y1="132" x2="298" y2="143" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+  <line x1="302" y1="132" x2="312" y2="150" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+  <line x1="312" y1="132" x2="318" y2="143" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.5" />
+  <line x1="272" y1="141" x2="282" y2="141" stroke="#ffffff" stroke-width="1" />
+  <line x1="318" y1="141" x2="328" y2="141" stroke="#ffffff" stroke-width="1" />
+
+  
+  <path d="M 298 188 L 290 185 L 310 181 L 290 177 L 310 173 L 290 169 L 310 165 L 290 161 L 310 157 L 298 154" fill="none" stroke="#ffffff" stroke-width="1.2" />
+
+  
+  <line x1="335" y1="140" x2="335" y2="180" stroke="#ffffff" stroke-width="1.2" marker-start="url(#arrow-rev)" marker-end="url(#arrow)" />
+  <text x="342" y="164" font-family="monospace" font-size="9" fill="#ffffff" opacity="0.8">STROKE 8.5mm</text>
+
+  
+  <line x1="276" y1="108" x2="324" y2="108" stroke="#ffffff" stroke-width="1.5" />
+  <line x1="280" y1="112" x2="320" y2="112" stroke="#ffffff" stroke-width="1" />
+  
+  <path d="M 284 112 C 284 122, 296 122, 298 126" fill="none" stroke="#ffffff" stroke-width="0.75" />
+  <path d="M 316 112 C 316 122, 304 122, 302 126" fill="none" stroke="#ffffff" stroke-width="0.75" />
+
+  
+  
+  <rect x="282" y="99" width="36" height="7" rx="1" fill="none" stroke="#ffffff" stroke-width="1" />
+  
+  <circle cx="286" cy="102.5" r="1.2" fill="#ffffff" />
+  <circle cx="293" cy="102.5" r="1.2" fill="#ffffff" />
+  <circle cx="300" cy="102.5" r="1.5" fill="#ffffff" />
+  <circle cx="307" cy="102.5" r="1.2" fill="#ffffff" />
+  <circle cx="314" cy="102.5" r="1.2" fill="#ffffff" />
+
+  
+  
+  <path d="M 298 99 C 297 91, 294 88, 300 81 C 306 88, 303 91, 302 99 Z" fill="none" stroke="#ffffff" stroke-width="0.9" />
+  
+  <line x1="300" y1="75" x2="300" y2="81" stroke="#ffffff" stroke-width="1" />
+  <line x1="298" y1="77" x2="302" y2="77" stroke="#ffffff" stroke-width="1" />
+  <circle cx="300" cy="74.5" r="0.9" fill="#ffffff" />
+
+  
+  <path d="M 289 99 C 287 93, 288 90, 290 86 C 293 89, 294 93, 293 99" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="290" cy="85" r="1.2" fill="#ffffff" />
+  <path d="M 282 99 C 280 94, 281 92, 283 89 C 285 92, 286 95, 285 99" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="283" cy="88" r="1" fill="#ffffff" />
+
+  
+  <path d="M 311 99 C 313 93, 312 90, 310 86 C 307 89, 306 93, 307 99" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="310" cy="85" r="1.2" fill="#ffffff" />
+  <path d="M 318 99 C 320 94, 319 92, 317 89 C 315 92, 314 95, 315 99" fill="none" stroke="#ffffff" stroke-width="0.8" />
+  <circle cx="317" cy="88" r="1" fill="#ffffff" />
+
+  
+  <path d="M 285 99 C 288 91, 296 85, 300 83 C 304 85, 312 91, 315 99" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="2,1" />
+
+  
+  <rect x="282" y="91" width="36" height="7" rx="1" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,2" opacity="0.4" />
+  <path d="M 298 91 C 297 83, 294 80, 300 73 C 306 80, 303 83, 302 91 Z" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,2" opacity="0.4" />
+
+  
+  
+  <line x1="300" y1="520" x2="475" y2="365" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="3,3" stroke-opacity="0.6" />
+  <circle cx="300" cy="520" r="2" fill="#ffffff" />
+  <circle cx="475" cy="365" r="2" fill="#ffffff" />
+  
+  <line x1="387.5" y1="442.5" x2="355" y2="420" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.8" />
+  <line x1="355" y1="420" x2="315" y2="420" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.8" />
+  <text x="320" y="415" font-family="monospace" font-size="9" fill="#ffffff" opacity="0.8">CD = 234.0</text>
+
+  
+  <line x1="262" y1="74" x2="278" y2="74" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.5" />
+  <line x1="262" y1="108" x2="274" y2="108" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.5" />
+  <line x1="266" y1="74" x2="266" y2="108" stroke="#ffffff" stroke-width="0.6" marker-start="url(#arrow-rev)" marker-end="url(#arrow)" />
+  <text x="238" y="95" font-family="monospace" font-size="8" fill="#ffffff" opacity="0.7">34.0</text>
+
+  
+  <line x1="150" y1="520" x2="135" y2="520" stroke="#ffffff" stroke-width="0.5" />
+  <line x1="450" y1="520" x2="465" y2="520" stroke="#ffffff" stroke-width="0.5" />
+  <line x1="150" y1="675" x2="450" y2="675" stroke="#ffffff" stroke-width="0.6" marker-start="url(#arrow-rev)" marker-end="url(#arrow)" />
+  <line x1="150" y1="520" x2="150" y2="685" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,2" stroke-opacity="0.5" />
+  <line x1="450" y1="520" x2="450" y2="685" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2,2" stroke-opacity="0.5" />
+  <text x="278" y="669" font-family="monospace" font-size="9" fill="#ffffff" opacity="0.8">PCD Ø300.0</text>
+</svg>
