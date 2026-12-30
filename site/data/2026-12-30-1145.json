@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-30-1145",
+  "date": "2026-12-30",
+  "slot": "1145",
+  "text": "The heart has its reasons which reason knows nothing of.",
+  "author": "Blaise Pascal",
+  "work": "Pensées",
+  "origin": "baked",
+  "sentiment": "Melancholic",
+  "visual_brief": "A precise engineering section drawing of a dual-dial navigational compass, showing rigid concentric gears and degree markings in fine white linework against black. At the core, an uncoupled inner needle gently drifts off the calibrated grid at an oblique angle, indicated by a faint curved motion arrow.",
+  "alt": "Engineering section drawing of a mechanical compass with a drifting inner needle.",
+  "image": "data/images/2026-12-30-1145.svg",
+  "image_method": "fallback",
+  "errors": {
+    "image": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
+}

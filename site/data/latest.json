@@ -1,14 +1,21 @@
 {
-  "id": "2026-12-29-2345",
-  "date": "2026-12-29",
-  "slot": "2345",
-  "text": "To see with eyes unclouded by hate.",
-  "author": "Prince Ashitaka",
-  "work": "Princess Mononoke",
-  "origin": "https://en.wikiquote.org/wiki/Princess_Mononoke",
-  "sentiment": "Martial Arts",
-  "visual_brief": "An engineering diagram of an optical collimator shown in longitudinal cross-section, illustrating scattered, turbulent light rays entering from one side and resolving into a single, perfectly parallel beam. Crisp technical line drawing on deep black, featuring optical centerlines, focal point tick marks, and minimal angular dimension callouts.",
-  "alt": "Technical cross-section diagram of an optical lens aligning scattered light rays.",
-  "image": "data/images/2026-12-29-2345.svg",
-  "image_method": "llm"
+  "id": "2026-12-30-1145",
+  "date": "2026-12-30",
+  "slot": "1145",
+  "text": "The heart has its reasons which reason knows nothing of.",
+  "author": "Blaise Pascal",
+  "work": "Pensées",
+  "origin": "baked",
+  "sentiment": "Melancholic",
+  "visual_brief": "A precise engineering section drawing of a dual-dial navigational compass, showing rigid concentric gears and degree markings in fine white linework against black. At the core, an uncoupled inner needle gently drifts off the calibrated grid at an oblique angle, indicated by a faint curved motion arrow.",
+  "alt": "Engineering section drawing of a mechanical compass with a drifting inner needle.",
+  "image": "data/images/2026-12-30-1145.svg",
+  "image_method": "fallback",
+  "errors": {
+    "image": [
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out",
+      "LLM request failed: TimeoutError after 240s: The read operation timed out"
+    ]
+  }
 }
