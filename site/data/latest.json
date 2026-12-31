@@ -1,23 +1,14 @@
 {
-  "id": "2026-12-31-1145",
+  "id": "2026-12-31-2345",
   "date": "2026-12-31",
-  "slot": "1145",
-  "text": "Whereof one cannot speak, thereof one must be silent.",
-  "author": "Ludwig Wittgenstein",
-  "work": "Tractatus Logico-Philosophicus",
+  "slot": "2345",
+  "text": "I must not fear.\nFear is the mind-killer.\nFear is the little-death that brings total obliteration.\nI will face my fear.",
+  "author": "Frank Herbert",
+  "work": "Dune",
   "origin": "baked",
-  "sentiment": "Piques interest",
-  "visual_brief": "An abstract precision instrument evoking: piques interest, as an engineering drawing",
-  "alt": "Technical line drawing of a precision instrument",
-  "image": "data/images/2026-12-31-1145.svg",
-  "image_method": "llm",
-  "errors": {
-    "curator": [
-      "LLM request failed: TimeoutError after 240s: The read operation timed out",
-      "LLM request failed: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    ],
-    "image": [
-      "LLM request failed: TimeoutError after 240s: The read operation timed out"
-    ]
-  }
+  "sentiment": "Motivational",
+  "visual_brief": "A precise engineering cross-section of an atmospheric reentry shield enduring high-velocity compression, with fine white lines mapping the detached bow shock and laminar flow streamlines diverting safely around the hull. Dimension ticks and pressure gradient vectors show the deflection of extreme external forces.",
+  "alt": "Engineering cross-section of a heat shield deflecting intense atmospheric shockwaves",
+  "image": "data/images/2026-12-31-2345.svg",
+  "image_method": "llm"
 }

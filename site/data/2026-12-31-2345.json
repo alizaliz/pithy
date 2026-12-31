@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-31-2345",
+  "date": "2026-12-31",
+  "slot": "2345",
+  "text": "I must not fear.\nFear is the mind-killer.\nFear is the little-death that brings total obliteration.\nI will face my fear.",
+  "author": "Frank Herbert",
+  "work": "Dune",
+  "origin": "baked",
+  "sentiment": "Motivational",
+  "visual_brief": "A precise engineering cross-section of an atmospheric reentry shield enduring high-velocity compression, with fine white lines mapping the detached bow shock and laminar flow streamlines diverting safely around the hull. Dimension ticks and pressure gradient vectors show the deflection of extreme external forces.",
+  "alt": "Engineering cross-section of a heat shield deflecting intense atmospheric shockwaves",
+  "image": "data/images/2026-12-31-2345.svg",
+  "image_method": "llm"
+}
