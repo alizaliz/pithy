@@ -1,0 +1,14 @@
+{
+  "id": "2027-01-01-1145",
+  "date": "2027-01-01",
+  "slot": "1145",
+  "text": "Where God has a church the devil will have his chapel.",
+  "author": "English proverb",
+  "work": null,
+  "origin": "https://en.wikiquote.org/wiki/English_proverbs",
+  "sentiment": "Wry",
+  "visual_brief": "An architectural elevation in white drafting lines on black, depicting a grand Gothic cathedral facade with a tiny, crooked lean-to chapel grafted directly onto its structural flying buttress, complete with cross-hatching and subtle dimension lines.",
+  "alt": "Architectural elevation of a grand cathedral with a parasitic annex attached",
+  "image": "data/images/2027-01-01-1145.svg",
+  "image_method": "llm"
+}
