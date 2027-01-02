@@ -1,0 +1,14 @@
+{
+  "id": "2027-01-02-1145",
+  "date": "2027-01-02",
+  "slot": "1145",
+  "text": "We are the local embodiment of a Cosmos grown to self-awareness.",
+  "author": "Carl Sagan",
+  "work": "Cosmos",
+  "origin": "baked",
+  "sentiment": "Wonder",
+  "visual_brief": "Precise engineering schematic of an open-truss parabolic radio telescope dish tilted steeply toward the zenith. Fine structural cross-bracing, coordinate axes, and dashed ray-path vectors converge cleanly from the void into the central feed horn.",
+  "alt": "Engineering line drawing of an open-truss radio telescope aimed upward.",
+  "image": "data/images/2027-01-02-1145.svg",
+  "image_method": "llm"
+}
